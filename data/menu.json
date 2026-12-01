@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-11-30T17:18:06.059Z",
+ "scrapedAt": "2026-12-01T10:17:59.635Z",
  "area": {
   "slug": "gongye-e-1",
   "name": "工業東一區"
@@ -1012,75 +1012,13 @@
    },
    "vendors": [
     {
-     "id": "6b093d3fa1f0a90001737add",
-     "url": "https://www.mangotree.tw/products/dou-lao-yeh",
-     "name": "每日豆老爺",
-     "priceRange": "",
-     "soldOut": false,
-     "status": "active",
-     "quantity": 106,
-     "availableFrom": "2026-11-30T08:00:00.000Z",
-     "availableUntil": "2026-12-01T01:50:00.000Z",
-     "maxOrderQty": 0,
-     "items": [
-      {
-       "id": "6b093d416f995a000164a4bb",
-       "sku": "ML005001",
-       "name": "豆漿(非基改) $20 / 有糖",
-       "price": 20,
-       "priceLabel": "NT$20",
-       "qty": 21
-      },
-      {
-       "id": "6b093d416f995a000164a4bc",
-       "sku": "ML005002",
-       "name": "豆漿(非基改) $20 / 無糖",
-       "price": 20,
-       "priceLabel": "NT$20",
-       "qty": 43
-      },
-      {
-       "id": "6b093d416f995a000164a4bd",
-       "sku": "ML005003",
-       "name": "黑芝麻堅果 $25 / 低糖",
-       "price": 25,
-       "priceLabel": "NT$25",
-       "qty": 12
-      },
-      {
-       "id": "6b093d426f995a000164a4be",
-       "sku": "ML005004",
-       "name": "黑芝麻豆漿 $25 / 低糖",
-       "price": 25,
-       "priceLabel": "NT$25",
-       "qty": 15
-      },
-      {
-       "id": "6b093d426f995a000164a4bf",
-       "sku": "ML005005",
-       "name": "穀釀燕麥 $25 / 無加糖",
-       "price": 25,
-       "priceLabel": "NT$25",
-       "qty": 8
-      },
-      {
-       "id": "6b093d426f995a000164a4c0",
-       "sku": "ML005006",
-       "name": "紅豆薏仁 $25 / 正常",
-       "price": 25,
-       "priceLabel": "NT$25",
-       "qty": 7
-      }
-     ]
-    },
-    {
      "id": "6b093d2ea1f0a90001737ad3",
      "url": "https://www.mangotree.tw/products/shih-sing-shuei-guo-hang-6b093d2ea1f0a90001737ad3",
      "name": "十興水果行",
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 123,
+     "quantity": 2,
      "availableFrom": "2026-11-30T08:00:00.000Z",
      "availableUntil": "2026-12-01T01:50:00.000Z",
      "maxOrderQty": -1,
@@ -1091,7 +1029,7 @@
        "name": "水果小確幸(2樣、圓盒) $40",
        "price": 45,
        "priceLabel": "NT$45",
-       "qty": 66
+       "qty": 0
       },
       {
        "id": "6b093d332f7c040001184743",
@@ -1099,7 +1037,7 @@
        "name": "清爽獨饗盒(3樣、方盒) $65",
        "price": 80,
        "priceLabel": "NT$80",
-       "qty": 57
+       "qty": 2
       }
      ]
     },
@@ -1110,7 +1048,7 @@
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 308,
+     "quantity": 298,
      "availableFrom": "2026-11-30T08:00:00.000Z",
      "availableUntil": "2026-12-01T01:50:00.000Z",
      "maxOrderQty": 0,
@@ -1177,7 +1115,7 @@
        "name": "炒米粉 $75 / 原味",
        "price": 75,
        "priceLabel": "NT$75",
-       "qty": 10
+       "qty": 9
       },
       {
        "id": "6b092d3573478200015f31bc",
@@ -1201,7 +1139,7 @@
        "name": "炒粄條 $75 / 原味",
        "price": 75,
        "priceLabel": "NT$75",
-       "qty": 10
+       "qty": 9
       },
       {
        "id": "6b092d3673478200015f31bf",
@@ -1225,7 +1163,7 @@
        "name": "什錦 $80 / 湯麵",
        "price": 80,
        "priceLabel": "NT$80",
-       "qty": 10
+       "qty": 9
       },
       {
        "id": "6b092d3673478200015f31c2",
@@ -1313,7 +1251,7 @@
        "name": "紅燒臭豆腐 $90 / 飯",
        "price": 90,
        "priceLabel": "NT$90",
-       "qty": 10
+       "qty": 9
       },
       {
        "id": "6b092d3673478200015f31cd",
@@ -1321,7 +1259,7 @@
        "name": "紅燒臭豆腐 $90 / 米粉",
        "price": 90,
        "priceLabel": "NT$90",
-       "qty": 9
+       "qty": 8
       },
       {
        "id": "6b092d3673478200015f31ce",
@@ -1329,7 +1267,7 @@
        "name": "紅燒臭豆腐 $90 / 冬粉",
        "price": 90,
        "priceLabel": "NT$90",
-       "qty": 10
+       "qty": 8
       },
       {
        "id": "6b092d3673478200015f31cf",
@@ -1361,7 +1299,7 @@
        "name": "經濟餐盒 $90 / 單點",
        "price": 90,
        "priceLabel": "NT$90",
-       "qty": 9
+       "qty": 6
       }
      ]
     },
@@ -1372,7 +1310,7 @@
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 73,
+     "quantity": 42,
      "availableFrom": "2026-11-30T08:00:00.000Z",
      "availableUntil": "2026-12-01T01:50:00.000Z",
      "maxOrderQty": 0,
@@ -1383,7 +1321,7 @@
        "name": "台式香蒜嫩雞胸 $125",
        "price": 125,
        "priceLabel": "NT$125",
-       "qty": 20
+       "qty": 8
       },
       {
        "id": "6b092c972f7c04000117ec60",
@@ -1391,7 +1329,7 @@
        "name": "韓式泡菜梅花豬 $119",
        "price": 119,
        "priceLabel": "NT$119",
-       "qty": 15
+       "qty": 10
       },
       {
        "id": "6b092c982f7c04000117ec7a",
@@ -1399,7 +1337,7 @@
        "name": "香檸椒鹽台灣鯛 $115",
        "price": 115,
        "priceLabel": "NT$115",
-       "qty": 15
+       "qty": 4
       },
       {
        "id": "6b092c992f7c04000117ecb0",
@@ -1407,7 +1345,7 @@
        "name": "塔香三杯雞菲力 $130",
        "price": 130,
        "priceLabel": "NT$130",
-       "qty": 13
+       "qty": 11
       },
       {
        "id": "6b092c992f7c04000117ecb4",
@@ -1415,7 +1353,7 @@
        "name": "慢火熟成油封雞 $139",
        "price": 139,
        "priceLabel": "NT$139",
-       "qty": 10
+       "qty": 9
       }
      ]
     },
@@ -1426,7 +1364,7 @@
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 145,
+     "quantity": 122,
      "availableFrom": "2026-11-30T08:00:00.000Z",
      "availableUntil": "2026-12-01T01:50:00.000Z",
      "maxOrderQty": 0,
@@ -1437,7 +1375,7 @@
        "name": "打拋豬肉飯 $150",
        "price": 150,
        "priceLabel": "NT$150",
-       "qty": 11
+       "qty": 3
       },
       {
        "id": "6b092ca62f7c04000117edd0",
@@ -1445,7 +1383,7 @@
        "name": "打拋牛肉飯 $170",
        "price": 170,
        "priceLabel": "NT$170",
-       "qty": 15
+       "qty": 12
       },
       {
        "id": "6b092ca62f7c04000117edd3",
@@ -1453,7 +1391,7 @@
        "name": "綠咖喱雞肉飯 $180",
        "price": 180,
        "priceLabel": "NT$180",
-       "qty": 15
+       "qty": 11
       },
       {
        "id": "6b092ca62f7c04000117edd6",
@@ -1461,7 +1399,7 @@
        "name": "泰式烤豬肉飯 $190",
        "price": 190,
        "priceLabel": "NT$190",
-       "qty": 15
+       "qty": 14
       },
       {
        "id": "6b092ca62f7c04000117edd8",
@@ -1469,7 +1407,7 @@
        "name": "泰式椒麻雞飯 $190",
        "price": 190,
        "priceLabel": "NT$190",
-       "qty": 15
+       "qty": 10
       },
       {
        "id": "6b092ca62f7c04000117eddb",
@@ -1493,7 +1431,7 @@
        "name": "月亮蝦餅 (半張) $90",
        "price": 90,
        "priceLabel": "NT$90",
-       "qty": 14
+       "qty": 12
       },
       {
        "id": "6b092ca72f7c04000117edf3",
@@ -1528,7 +1466,7 @@
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 161,
+     "quantity": 105,
      "availableFrom": "2026-11-30T08:00:00.000Z",
      "availableUntil": "2026-12-01T01:50:00.000Z",
      "maxOrderQty": 0,
@@ -1539,7 +1477,7 @@
        "name": "排骨飯 $110",
        "price": 110,
        "priceLabel": "NT$110",
-       "qty": 46
+       "qty": 13
       },
       {
        "id": "6b092c9523cd830001ac4efa",
@@ -1547,7 +1485,7 @@
        "name": "辣味蔥爆雞腿肉飯 $120",
        "price": 120,
        "priceLabel": "NT$120",
-       "qty": 20
+       "qty": 15
       },
       {
        "id": "6b092c9523cd830001ac4efb",
@@ -1555,7 +1493,7 @@
        "name": "雞腿飯 $130",
        "price": 130,
        "priceLabel": "NT$130",
-       "qty": 19
+       "qty": 17
       },
       {
        "id": "6b092c9523cd830001ac4efc",
@@ -1563,7 +1501,7 @@
        "name": "香煎無骨雞腿飯 $130",
        "price": 130,
        "priceLabel": "NT$130",
-       "qty": 18
+       "qty": 11
       },
       {
        "id": "6b092c9623cd830001ac4efd",
@@ -1571,7 +1509,7 @@
        "name": "(炸)無骨雞腿飯 $130",
        "price": 130,
        "priceLabel": "NT$130",
-       "qty": 20
+       "qty": 19
       },
       {
        "id": "6b092c9623cd830001ac4eff",
@@ -1579,7 +1517,7 @@
        "name": "黃金雞腿飯 $130",
        "price": 130,
        "priceLabel": "NT$130",
-       "qty": 19
+       "qty": 14
       },
       {
        "id": "6b092c9723cd830001ac4f0e",
@@ -1587,7 +1525,7 @@
        "name": "蒲燒鯛魚飯 $120",
        "price": 120,
        "priceLabel": "NT$120",
-       "qty": 10
+       "qty": 8
       },
       {
        "id": "6b092c9723cd830001ac4f11",
@@ -1595,7 +1533,7 @@
        "name": "魚排飯 $110",
        "price": 110,
        "priceLabel": "NT$110",
-       "qty": 9
+       "qty": 8
       }
      ]
     },
@@ -1606,7 +1544,7 @@
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 102,
+     "quantity": 72,
      "availableFrom": "2026-11-30T08:00:00.000Z",
      "availableUntil": "2026-12-01T01:50:00.000Z",
      "maxOrderQty": 0,
@@ -1617,7 +1555,7 @@
        "name": "紅燒牛肉麵 $180",
        "price": 180,
        "priceLabel": "NT$180",
-       "qty": 8
+       "qty": 7
       },
       {
        "id": "6b092c9223cd830001ac4ead",
@@ -1625,7 +1563,7 @@
        "name": "牛肉乾麵 $180",
        "price": 180,
        "priceLabel": "NT$180",
-       "qty": 8
+       "qty": 7
       },
       {
        "id": "6b092c9223cd830001ac4eaf",
@@ -1633,7 +1571,7 @@
        "name": "醡醬麵 $95",
        "price": 95,
        "priceLabel": "NT$95",
-       "qty": 8
+       "qty": 6
       },
       {
        "id": "6b092c9223cd830001ac4eb1",
@@ -1641,7 +1579,7 @@
        "name": "榨菜肉絲麵 $95",
        "price": 95,
        "priceLabel": "NT$95",
-       "qty": 8
+       "qty": 7
       },
       {
        "id": "6b092c9223cd830001ac4eb2",
@@ -1665,7 +1603,7 @@
        "name": "韭菜水餃10個 $85",
        "price": 85,
        "priceLabel": "NT$85",
-       "qty": 10
+       "qty": 5
       },
       {
        "id": "6b092c9323cd830001ac4eb6",
@@ -1673,7 +1611,7 @@
        "name": "高麗菜水餃10個 $85",
        "price": 85,
        "priceLabel": "NT$85",
-       "qty": 10
+       "qty": 4
       },
       {
        "id": "6b092c9323cd830001ac4eb8",
@@ -1689,7 +1627,7 @@
        "name": "鍋貼9個 $110",
        "price": 110,
        "priceLabel": "NT$110",
-       "qty": 6
+       "qty": 3
       },
       {
        "id": "6b092c9323cd830001ac4eba",
@@ -1697,7 +1635,7 @@
        "name": "鮮蝦蒸餃 $120",
        "price": 120,
        "priceLabel": "NT$120",
-       "qty": 7
+       "qty": 5
       },
       {
        "id": "6b092c9323cd830001ac4ebb",
@@ -1705,7 +1643,7 @@
        "name": "酸辣湯(小) $55",
        "price": 55,
        "priceLabel": "NT$55",
-       "qty": 8
+       "qty": 3
       },
       {
        "id": "6b092c9423cd830001ac4ebc",
@@ -1713,7 +1651,7 @@
        "name": "豆腐蛋花湯(小) $55",
        "price": 55,
        "priceLabel": "NT$55",
-       "qty": 8
+       "qty": 4
       }
      ]
     },
@@ -1724,7 +1662,7 @@
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 184,
+     "quantity": 69,
      "availableFrom": "2026-11-30T08:00:00.000Z",
      "availableUntil": "2026-12-01T01:50:00.000Z",
      "maxOrderQty": 0,
@@ -1735,7 +1673,7 @@
        "name": "雞滷飯 $60",
        "price": 60,
        "priceLabel": "NT$60",
-       "qty": 18
+       "qty": 6
       },
       {
        "id": "6b092c9723cd830001ac4f33",
@@ -1743,7 +1681,7 @@
        "name": "香菇油飯 $55",
        "price": 55,
        "priceLabel": "NT$55",
-       "qty": 14
+       "qty": 0
       },
       {
        "id": "6b092c9723cd830001ac4f3c",
@@ -1751,7 +1689,7 @@
        "name": "雞滷飯普拉斯 $90",
        "price": 90,
        "priceLabel": "NT$90",
-       "qty": 14
+       "qty": 0
       },
       {
        "id": "6b092c9823cd830001ac4f46",
@@ -1759,7 +1697,7 @@
        "name": "椒鹽蔥豬飯 $80",
        "price": 80,
        "priceLabel": "NT$80",
-       "qty": 10
+       "qty": 3
       },
       {
        "id": "6b092c9823cd830001ac4f49",
@@ -1767,7 +1705,7 @@
        "name": "肉多多雞絲飯 $80",
        "price": 80,
        "priceLabel": "NT$80",
-       "qty": 8
+       "qty": 5
       },
       {
        "id": "6b092c9823cd830001ac4f50",
@@ -1775,7 +1713,7 @@
        "name": "時蔬香菇油飯餐盒 $110",
        "price": 110,
        "priceLabel": "NT$110",
-       "qty": 11
+       "qty": 0
       },
       {
        "id": "6b092c9823cd830001ac4f56",
@@ -1783,7 +1721,7 @@
        "name": "滷雞排(腿排)油飯餐盒 $146",
        "price": 146,
        "priceLabel": "NT$146",
-       "qty": 5
+       "qty": 4
       },
       {
        "id": "6b092c9823cd830001ac4f58",
@@ -1791,7 +1729,7 @@
        "name": "炙烤大雞腿油飯餐盒 $168",
        "price": 168,
        "priceLabel": "NT$168",
-       "qty": 5
+       "qty": 4
       },
       {
        "id": "6b092c9823cd830001ac4f5a",
@@ -1799,7 +1737,7 @@
        "name": "炙烤大雞腿紫米餐盒 $155",
        "price": 155,
        "priceLabel": "NT$155",
-       "qty": 4
+       "qty": 1
       },
       {
        "id": "6b092c9823cd830001ac4f5c",
@@ -1807,7 +1745,7 @@
        "name": "炙烤大雞腿餐盒 $150",
        "price": 150,
        "priceLabel": "NT$150",
-       "qty": 6
+       "qty": 4
       },
       {
        "id": "6b092c9923cd830001ac4f5f",
@@ -1815,7 +1753,7 @@
        "name": "花椒豬里肌餐盒 $135",
        "price": 135,
        "priceLabel": "NT$135",
-       "qty": 6
+       "qty": 3
       },
       {
        "id": "6b092c9923cd830001ac4f61",
@@ -1831,7 +1769,7 @@
        "name": "炙燒牛五花餐盒 $148",
        "price": 148,
        "priceLabel": "NT$148",
-       "qty": 6
+       "qty": 5
       },
       {
        "id": "6b092c9923cd830001ac4f6e",
@@ -1839,7 +1777,7 @@
        "name": "蔥香滷雞排(腿排)餐盒 $128",
        "price": 128,
        "priceLabel": "NT$128",
-       "qty": 8
+       "qty": 4
       },
       {
        "id": "6b092c9923cd830001ac4f70",
@@ -1847,7 +1785,7 @@
        "name": "椒鹽蔥豬餐盒 $128",
        "price": 128,
        "priceLabel": "NT$128",
-       "qty": 8
+       "qty": 3
       },
       {
        "id": "6b092c9923cd830001ac4f72",
@@ -1855,7 +1793,7 @@
        "name": "香蒜嫩雞餐盒 $135",
        "price": 135,
        "priceLabel": "NT$135",
-       "qty": 8
+       "qty": 7
       },
       {
        "id": "6b092c9923cd830001ac4f74",
@@ -1863,7 +1801,7 @@
        "name": "桔醬白肉餐盒 $132",
        "price": 132,
        "priceLabel": "NT$132",
-       "qty": 8
+       "qty": 2
       },
       {
        "id": "6b092c9a23cd830001ac4f7b",
@@ -1871,7 +1809,7 @@
        "name": "蒜泥白肉餐盒 $132",
        "price": 132,
        "priceLabel": "NT$132",
-       "qty": 5
+       "qty": 2
       },
       {
        "id": "6b092c9a23cd830001ac4f7d",
@@ -1879,7 +1817,7 @@
        "name": "蘿蔔排骨湯 $52",
        "price": 52,
        "priceLabel": "NT$52",
-       "qty": 14
+       "qty": 7
       },
       {
        "id": "6b092c9a23cd830001ac4f82",
@@ -1887,7 +1825,7 @@
        "name": "貢丸蘿蔔湯 $50",
        "price": 50,
        "priceLabel": "NT$50",
-       "qty": 11
+       "qty": 0
       },
       {
        "id": "6b092c9a23cd830001ac4f85",
@@ -1895,7 +1833,7 @@
        "name": "季節性燙青菜 $45",
        "price": 45,
        "priceLabel": "NT$45",
-       "qty": 7
+       "qty": 1
       }
      ]
     },
@@ -1906,7 +1844,7 @@
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 389,
+     "quantity": 327,
      "availableFrom": "2026-11-30T08:00:00.000Z",
      "availableUntil": "2026-12-01T01:50:00.000Z",
      "maxOrderQty": 0,
@@ -1917,7 +1855,7 @@
        "name": "大王靜焙烏龍茶 $37 / 無糖微冰",
        "price": 37,
        "priceLabel": "NT$37",
-       "qty": 26
+       "qty": 22
       },
       {
        "id": "6b092c942f7c04000117eb71",
@@ -1925,7 +1863,7 @@
        "name": "大王靜焙烏龍茶 $37 / 微糖微冰",
        "price": 37,
        "priceLabel": "NT$37",
-       "qty": 30
+       "qty": 28
       },
       {
        "id": "6b092c942f7c04000117eb75",
@@ -1933,7 +1871,7 @@
        "name": "黃金粉角烏龍茶 $52 / 無糖微冰",
        "price": 52,
        "priceLabel": "NT$52",
-       "qty": 11
+       "qty": 1
       },
       {
        "id": "6b092c942f7c04000117eb79",
@@ -1941,7 +1879,7 @@
        "name": "黃金粉角烏龍茶 $52 / 微糖微冰",
        "price": 52,
        "priceLabel": "NT$52",
-       "qty": 10
+       "qty": 6
       },
       {
        "id": "6b092c942f7c04000117eb7c",
@@ -1949,7 +1887,7 @@
        "name": "大王烏龍冬瓜茶 $47 / 固定甜微冰(冬瓜本身甜度)",
        "price": 47,
        "priceLabel": "NT$47",
-       "qty": 30
+       "qty": 24
       },
       {
        "id": "6b092c942f7c04000117eb7f",
@@ -1957,7 +1895,7 @@
        "name": "大王烏龍檸檬茶 $65 / 微糖微冰",
        "price": 65,
        "priceLabel": "NT$65",
-       "qty": 19
+       "qty": 18
       },
       {
        "id": "6b092c942f7c04000117eb81",
@@ -1965,7 +1903,7 @@
        "name": "蕎麥焙香 $45 / 無糖微冰",
        "price": 45,
        "priceLabel": "NT$45",
-       "qty": 15
+       "qty": 9
       },
       {
        "id": "6b092c942f7c04000117eb84",
@@ -1973,7 +1911,7 @@
        "name": "蕎麥焙香 $45 / 微糖微冰",
        "price": 45,
        "priceLabel": "NT$45",
-       "qty": 15
+       "qty": 14
       },
       {
        "id": "6b092c942f7c04000117eb89",
@@ -1981,7 +1919,7 @@
        "name": "黑糖粉粿蕎麥焙香 $60 / 無糖微冰",
        "price": 60,
        "priceLabel": "NT$60",
-       "qty": 14
+       "qty": 13
       },
       {
        "id": "6b092c942f7c04000117eb8b",
@@ -1989,7 +1927,7 @@
        "name": "黑糖粉粿蕎麥焙香 $60 / 微糖微冰",
        "price": 60,
        "priceLabel": "NT$60",
-       "qty": 14
+       "qty": 13
       },
       {
        "id": "6b092c952f7c04000117eb8f",
@@ -1997,7 +1935,7 @@
        "name": "黑糖粉粿烏龍茶 $52 / 無糖微冰",
        "price": 52,
        "priceLabel": "NT$52",
-       "qty": 15
+       "qty": 13
       },
       {
        "id": "6b092c952f7c04000117eb91",
@@ -2013,7 +1951,7 @@
        "name": "大王烏龍梅子脆脆 $60 / 無糖微冰",
        "price": 60,
        "priceLabel": "NT$60",
-       "qty": 17
+       "qty": 16
       },
       {
        "id": "6b092c952f7c04000117eb97",
@@ -2021,7 +1959,7 @@
        "name": "大王烏龍梅子脆脆 $60 / 微糖微冰",
        "price": 60,
        "priceLabel": "NT$60",
-       "qty": 20
+       "qty": 19
       },
       {
        "id": "6b092c952f7c04000117eb99",
@@ -2045,7 +1983,7 @@
        "name": "霍頓莊園鮮奶茶 $70 / 無糖微冰",
        "price": 70,
        "priceLabel": "NT$70",
-       "qty": 15
+       "qty": 14
       },
       {
        "id": "6b092c952f7c04000117ebb6",
@@ -2053,7 +1991,7 @@
        "name": "霍頓莊園鮮奶茶 $70 / 微糖微冰",
        "price": 70,
        "priceLabel": "NT$70",
-       "qty": 15
+       "qty": 10
       },
       {
        "id": "6b092c952f7c04000117ebb9",
@@ -2061,7 +1999,7 @@
        "name": "大王台灣四季青 $37 / 無糖微冰",
        "price": 37,
        "priceLabel": "NT$37",
-       "qty": 20
+       "qty": 11
       },
       {
        "id": "6b092c952f7c04000117ebbd",
@@ -2069,7 +2007,7 @@
        "name": "大王台灣四季青 $37 / 微糖微冰",
        "price": 37,
        "priceLabel": "NT$37",
-       "qty": 19
+       "qty": 18
       },
       {
        "id": "6b092c952f7c04000117ebbf",
@@ -2077,7 +2015,7 @@
        "name": "大王烏龍佐蜂蜜 $65 / 固定甜微冰(蜂蜜甜)",
        "price": 65,
        "priceLabel": "NT$65",
-       "qty": 10
+       "qty": 7
       },
       {
        "id": "6b092c952f7c04000117ebc1",
@@ -2085,7 +2023,7 @@
        "name": "大王烏龍鮮奶茶 $70 / 無糖微冰",
        "price": 70,
        "priceLabel": "NT$70",
-       "qty": 15
+       "qty": 13
       },
       {
        "id": "6b092c952f7c04000117ebda",
@@ -2093,61 +2031,7 @@
        "name": "大王烏龍鮮奶茶 $70 / 微糖微冰",
        "price": 70,
        "priceLabel": "NT$70",
-       "qty": 15
-      }
-     ]
-    },
-    {
-     "id": "6b08ed06601b8200010d8ac7",
-     "url": "https://www.mangotree.tw/products/mei-rih-sian-liang-chiang-gou-6b08ed06601b8200010d8ac7",
-     "name": "每日精選副餐",
-     "priceRange": "",
-     "soldOut": false,
-     "status": "active",
-     "quantity": 52,
-     "availableFrom": "2026-11-30T08:00:00.000Z",
-     "availableUntil": "2026-12-01T01:50:00.000Z",
-     "maxOrderQty": -1,
-     "items": [
-      {
-       "id": "6b08ed0723cd830001ab6e2f",
-       "sku": "ML112714",
-       "name": "蜂蜜生乳酪大福 $56",
-       "price": 56,
-       "priceLabel": "NT$56",
-       "qty": 0
-      },
-      {
-       "id": "6b08ed0723cd830001ab6e32",
-       "sku": "ML112715",
-       "name": "紅豆大福 $45",
-       "price": 45,
-       "priceLabel": "NT$45",
-       "qty": 4
-      },
-      {
-       "id": "6b08ed0723cd830001ab6e36",
-       "sku": "ML112716",
-       "name": "綠葡萄生乳酪大福 $66",
-       "price": 66,
-       "priceLabel": "NT$66",
-       "qty": 48
-      },
-      {
-       "id": "6b08ed0723cd830001ab6e3a",
-       "sku": "ML112717",
-       "name": "生巧克力大福 $56",
-       "price": 56,
-       "priceLabel": "NT$56",
-       "qty": 0
-      },
-      {
-       "id": "6b08ed0723cd830001ab6e3e",
-       "sku": "ML112718",
-       "name": "花生大福 $45",
-       "price": 45,
-       "priceLabel": "NT$45",
-       "qty": 0
+       "qty": 14
       }
      ]
     }
@@ -2169,13 +2053,57 @@
    },
    "vendors": [
     {
+     "id": "6affc4306b1c11000110ebad",
+     "url": "https://www.mangotree.tw/products/mei-rih-sian-liang-chiang-gou-6affc4306b1c11000110ebad",
+     "name": "每日精選副餐",
+     "priceRange": "",
+     "soldOut": false,
+     "status": "active",
+     "quantity": 11,
+     "availableFrom": "2026-12-01T08:00:00.000Z",
+     "availableUntil": "2026-12-02T01:50:00.000Z",
+     "maxOrderQty": -1,
+     "items": [
+      {
+       "id": "6affc4319cd3530001d0af20",
+       "sku": "ML112035",
+       "name": "蜂蜜檸檬 $55",
+       "price": 55,
+       "priceLabel": "NT$55",
+       "qty": 11
+      }
+     ]
+    },
+    {
+     "id": "6affc4306b1c11000110eb9b",
+     "url": "https://www.mangotree.tw/products/mei-rih-sian-liang-chiang-gou-6affc4306b1c11000110eb9b",
+     "name": "每日精選副餐",
+     "priceRange": "",
+     "soldOut": false,
+     "status": "active",
+     "quantity": 10,
+     "availableFrom": "2026-12-01T08:00:00.000Z",
+     "availableUntil": "2026-12-02T01:50:00.000Z",
+     "maxOrderQty": -1,
+     "items": [
+      {
+       "id": "6affc431ebfb89000183cbe0",
+       "sku": "ML112006",
+       "name": "嵐萃無糖高山烏龍茶 $60",
+       "price": 60,
+       "priceLabel": "NT$60",
+       "qty": 10
+      }
+     ]
+    },
+    {
      "id": "6b093d3fa1f0a90001737adf",
      "url": "https://www.mangotree.tw/products/dou-lao-yeh-6b093d3fa1f0a90001737adf",
      "name": "每日豆老爺",
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 130,
+     "quantity": 122,
      "availableFrom": "2026-12-01T08:00:00.000Z",
      "availableUntil": "2026-12-02T01:50:00.000Z",
      "maxOrderQty": 0,
@@ -2194,7 +2122,7 @@
        "name": "豆漿(非基改) $20 / 無糖",
        "price": 20,
        "priceLabel": "NT$20",
-       "qty": 55
+       "qty": 48
       },
       {
        "id": "6b093d442f7c0400011847b1",
@@ -2210,7 +2138,7 @@
        "name": "黑芝麻豆漿 $25 / 低糖",
        "price": 25,
        "priceLabel": "NT$25",
-       "qty": 15
+       "qty": 14
       },
       {
        "id": "6b093d442f7c0400011847b3",
@@ -2237,7 +2165,7 @@
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 155,
+     "quantity": 133,
      "availableFrom": "2026-12-01T08:00:00.000Z",
      "availableUntil": "2026-12-02T01:50:00.000Z",
      "maxOrderQty": 0,
@@ -2248,7 +2176,7 @@
        "name": "水果小確幸(2樣、圓盒) $40",
        "price": 45,
        "priceLabel": "NT$45",
-       "qty": 75
+       "qty": 67
       },
       {
        "id": "6b093d316f995a000164a420",
@@ -2256,7 +2184,7 @@
        "name": "清爽獨饗盒(3樣、方盒) $65",
        "price": 80,
        "priceLabel": "NT$80",
-       "qty": 80
+       "qty": 66
       }
      ]
     },
@@ -2267,7 +2195,7 @@
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 185,
+     "quantity": 184,
      "availableFrom": "2026-12-01T08:00:00.000Z",
      "availableUntil": "2026-12-02T01:50:00.000Z",
      "maxOrderQty": 0,
@@ -2390,7 +2318,7 @@
        "name": "燙青菜 $50",
        "price": 50,
        "priceLabel": "NT$50",
-       "qty": 10
+       "qty": 9
       },
       {
        "id": "6b092ca92f7c04000117ee74",
@@ -2425,7 +2353,7 @@
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 1480,
+     "quantity": 1477,
      "availableFrom": "2026-12-01T08:00:00.000Z",
      "availableUntil": "2026-12-02T01:50:00.000Z",
      "maxOrderQty": 0,
@@ -2436,7 +2364,7 @@
        "name": "白鶴烏龍 $35 / 無糖微冰",
        "price": 35,
        "priceLabel": "NT$35",
-       "qty": 30
+       "qty": 29
       },
       {
        "id": "6b092ca423cd830001ac514c",
@@ -2452,7 +2380,7 @@
        "name": "黑鶴烏龍 $35 / 無糖微冰",
        "price": 35,
        "priceLabel": "NT$35",
-       "qty": 30
+       "qty": 29
       },
       {
        "id": "6b092ca423cd830001ac514e",
@@ -2468,7 +2396,7 @@
        "name": "紅鶴烏龍 $40 / 無糖微冰",
        "price": 40,
        "priceLabel": "NT$40",
-       "qty": 30
+       "qty": 29
       },
       {
        "id": "6b092ca523cd830001ac5151",
@@ -2847,7 +2775,7 @@
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 510,
+     "quantity": 506,
      "availableFrom": "2026-12-01T08:00:00.000Z",
      "availableUntil": "2026-12-02T01:50:00.000Z",
      "maxOrderQty": 0,
@@ -3314,7 +3242,7 @@
        "name": "雙醬咖喱 / 招牌起司豬排+歐姆蛋 $175",
        "price": 175,
        "priceLabel": "NT$175",
-       "qty": 5
+       "qty": 4
       },
       {
        "id": "6b092caa2f7c04000117eebd",
@@ -3538,7 +3466,7 @@
        "name": "丼飯 / 牛丼 $135",
        "price": 135,
        "priceLabel": "NT$135",
-       "qty": 5
+       "qty": 4
       },
       {
        "id": "6b092cb02f7c04000117ef38",
@@ -3554,7 +3482,7 @@
        "name": "丼飯 / 雞排丼飯 $135",
        "price": 135,
        "priceLabel": "NT$135",
-       "qty": 5
+       "qty": 4
       },
       {
        "id": "6b092cb02f7c04000117ef3b",
@@ -3570,7 +3498,7 @@
        "name": "蓋飯 / 炙燒雞排蓋飯 $135",
        "price": 135,
        "priceLabel": "NT$135",
-       "qty": 5
+       "qty": 4
       },
       {
        "id": "6b092cb12f7c04000117ef3e",
@@ -3677,7 +3605,7 @@
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 150,
+     "quantity": 141,
      "availableFrom": "2026-12-01T08:00:00.000Z",
      "availableUntil": "2026-12-02T01:50:00.000Z",
      "maxOrderQty": 0,
@@ -3696,7 +3624,7 @@
        "name": "炸無骨雞排 $105",
        "price": 105,
        "priceLabel": "NT$105",
-       "qty": 25
+       "qty": 24
       },
       {
        "id": "6b092caf23cd830001ac53d9",
@@ -3704,7 +3632,7 @@
        "name": "薄鹽鯖魚 $105",
        "price": 105,
        "priceLabel": "NT$105",
-       "qty": 10
+       "qty": 7
       },
       {
        "id": "6b092caf23cd830001ac53da",
@@ -3736,7 +3664,7 @@
        "name": "蒜泥白肉 $115",
        "price": 115,
        "priceLabel": "NT$115",
-       "qty": 15
+       "qty": 14
       },
       {
        "id": "6b092cb023cd830001ac53e5",
@@ -3744,7 +3672,7 @@
        "name": "滷雞腿 $120",
        "price": 120,
        "priceLabel": "NT$120",
-       "qty": 25
+       "qty": 23
       },
       {
        "id": "6b092cb123cd830001ac53e9",
@@ -3752,7 +3680,7 @@
        "name": "蔥油雞(主食另外裝盒) $130",
        "price": 130,
        "priceLabel": "NT$130",
-       "qty": 15
+       "qty": 13
       }
      ]
     },
@@ -3763,7 +3691,7 @@
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 120,
+     "quantity": 118,
      "availableFrom": "2026-12-01T08:00:00.000Z",
      "availableUntil": "2026-12-02T01:50:00.000Z",
      "maxOrderQty": 0,
@@ -3774,7 +3702,7 @@
        "name": "原味脆皮煎餃 $110",
        "price": 110,
        "priceLabel": "NT$110",
-       "qty": 30
+       "qty": 29
       },
       {
        "id": "6b092ca423cd830001ac5141",
@@ -3790,7 +3718,7 @@
        "name": "章魚燒脆皮煎餃(沒有章魚) $120",
        "price": 120,
        "priceLabel": "NT$120",
-       "qty": 30
+       "qty": 29
       },
       {
        "id": "6b092ca423cd830001ac5143",
@@ -3809,7 +3737,7 @@
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 290,
+     "quantity": 284,
      "availableFrom": "2026-12-01T08:00:00.000Z",
      "availableUntil": "2026-12-02T01:50:00.000Z",
      "maxOrderQty": 0,
@@ -3828,7 +3756,7 @@
        "name": "湯河粉 / 豬肉河粉 $120",
        "price": 120,
        "priceLabel": "NT$120",
-       "qty": 40
+       "qty": 38
       },
       {
        "id": "6b092ca22f7c04000117ed4d",
@@ -3852,7 +3780,7 @@
        "name": "乾河粉 / 乾豬肉河粉 $120",
        "price": 120,
        "priceLabel": "NT$120",
-       "qty": 10
+       "qty": 9
       },
       {
        "id": "6b092ca22f7c04000117ed53",
@@ -3860,7 +3788,7 @@
        "name": "炒泡麵 / 牛肉炒泡麵 $130",
        "price": 130,
        "priceLabel": "NT$130",
-       "qty": 10
+       "qty": 9
       },
       {
        "id": "6b092ca32f7c04000117ed55",
@@ -3884,7 +3812,7 @@
        "name": "炒飯 / 牛肉炒飯 $100",
        "price": 100,
        "priceLabel": "NT$100",
-       "qty": 10
+       "qty": 9
       },
       {
        "id": "6b092ca32f7c04000117ed58",
@@ -3900,7 +3828,7 @@
        "name": "炒飯 / 蝦仁炒飯 $100",
        "price": 100,
        "priceLabel": "NT$100",
-       "qty": 10
+       "qty": 9
       },
       {
        "id": "6b092ca42f7c04000117ed5b",
@@ -4021,7 +3949,7 @@
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 132,
+     "quantity": 103,
      "availableFrom": "2026-12-01T08:00:00.000Z",
      "availableUntil": "2026-12-02T01:50:00.000Z",
      "maxOrderQty": -1,
@@ -4032,7 +3960,7 @@
        "name": "牛奶5片/盒 $80",
        "price": 80,
        "priceLabel": "NT$80",
-       "qty": 50
+       "qty": 35
       },
       {
        "id": "6b08ed0723cd830001ab6e33",
@@ -4040,7 +3968,7 @@
        "name": "黑芝麻5片/盒 $80",
        "price": 80,
        "priceLabel": "NT$80",
-       "qty": 25
+       "qty": 21
       },
       {
        "id": "6b08ed0723cd830001ab6e37",
@@ -4048,7 +3976,7 @@
        "name": "巧克力5片/盒 $80",
        "price": 80,
        "priceLabel": "NT$80",
-       "qty": 15
+       "qty": 11
       },
       {
        "id": "6b08ed0723cd830001ab6e3b",
@@ -4056,7 +3984,7 @@
        "name": "抹茶5片/盒 $80",
        "price": 80,
        "priceLabel": "NT$80",
-       "qty": 22
+       "qty": 20
       },
       {
        "id": "6b08ed0723cd830001ab6e45",
@@ -4064,7 +3992,29 @@
        "name": "藍莓5片/盒 $80",
        "price": 80,
        "priceLabel": "NT$80",
-       "qty": 20
+       "qty": 16
+      }
+     ]
+    },
+    {
+     "id": "6b08ed06601b8200010d8abf",
+     "url": "https://www.mangotree.tw/products/mei-rih-sian-liang-chiang-gou-6b08ed06601b8200010d8abf",
+     "name": "每日精選副餐",
+     "priceRange": "",
+     "soldOut": false,
+     "status": "active",
+     "quantity": 0,
+     "availableFrom": "2026-12-01T08:00:00.000Z",
+     "availableUntil": "2026-12-02T01:50:00.000Z",
+     "maxOrderQty": -1,
+     "items": [
+      {
+       "id": "6b08ed0723cd830001ab6e2b",
+       "sku": "ML112701",
+       "name": "招牌三明治 $45",
+       "price": 45,
+       "priceLabel": "NT$45",
+       "qty": 0
       }
      ]
     }
@@ -4092,10 +4042,10 @@
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 130,
+     "quantity": 160,
      "availableFrom": "2026-12-02T08:00:00.000Z",
      "availableUntil": "2026-12-03T01:50:00.000Z",
-     "maxOrderQty": 0,
+     "maxOrderQty": -1,
      "items": [
       {
        "id": "6b093d4523cd830001acb25f",
@@ -4103,7 +4053,7 @@
        "name": "豆漿(非基改) $20 / 有糖",
        "price": 20,
        "priceLabel": "NT$20",
-       "qty": 25
+       "qty": 55
       },
       {
        "id": "6b093d4523cd830001acb260",
@@ -5809,7 +5759,7 @@
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 290,
+     "quantity": 289,
      "availableFrom": "2026-12-03T08:00:00.000Z",
      "availableUntil": "2026-12-04T01:50:00.000Z",
      "maxOrderQty": 0,
@@ -5868,7 +5818,7 @@
        "name": "飯食 / 滷肉飯+滷蛋 $75",
        "price": 75,
        "priceLabel": "NT$75",
-       "qty": 20
+       "qty": 19
       },
       {
        "id": "6b092cba73478200015f2705",
@@ -6852,263 +6802,13 @@
    },
    "vendors": [
     {
-     "id": "6b08ed06601b8200010d8ac5",
-     "url": "https://www.mangotree.tw/products/mei-rih-sian-liang-chiang-gou-6b08ed06601b8200010d8ac5",
-     "name": "每日精選副餐",
-     "priceRange": "",
-     "soldOut": false,
-     "status": "active",
-     "quantity": 42,
-     "availableFrom": "2026-12-01T02:00:00.000Z",
-     "availableUntil": "2026-12-01T05:00:00.000Z",
-     "maxOrderQty": -1,
-     "items": [
-      {
-       "id": "6b08ed072f7c040001170695",
-       "sku": "MT112708",
-       "name": "原味泡芙 $32",
-       "price": 32,
-       "priceLabel": "NT$32",
-       "qty": 3
-      },
-      {
-       "id": "6b08ed072f7c04000117069b",
-       "sku": "MT112709",
-       "name": "巧克力泡芙 $32",
-       "price": 32,
-       "priceLabel": "NT$32",
-       "qty": 8
-      },
-      {
-       "id": "6b08ed072f7c04000117069c",
-       "sku": "MT112710",
-       "name": "咖啡泡芙 $32",
-       "price": 32,
-       "priceLabel": "NT$32",
-       "qty": 12
-      },
-      {
-       "id": "6b08ed072f7c0400011706a0",
-       "sku": "MT112711",
-       "name": "檸檬泡芙 $37",
-       "price": 37,
-       "priceLabel": "NT$37",
-       "qty": 10
-      },
-      {
-       "id": "6b08ed072f7c0400011706ab",
-       "sku": "MT112713",
-       "name": "乳酪塔原味 $45",
-       "price": 45,
-       "priceLabel": "NT$45",
-       "qty": 9
-      }
-     ]
-    },
-    {
-     "id": "6affc4306b1c11000110eb9f",
-     "url": "https://www.mangotree.tw/products/mei-rih-sian-liang-chiang-gou-6affc4306b1c11000110eb9f",
-     "name": "每日精選副餐",
-     "priceRange": "",
-     "soldOut": false,
-     "status": "active",
-     "quantity": 152,
-     "availableFrom": "2026-12-01T02:00:00.000Z",
-     "availableUntil": "2026-12-01T05:00:00.000Z",
-     "maxOrderQty": -1,
-     "items": [
-      {
-       "id": "6affc4310287220001143cc1",
-       "sku": "MT112008",
-       "name": "原味 $49",
-       "price": 49,
-       "priceLabel": "NT$49",
-       "qty": 47
-      },
-      {
-       "id": "6affc4310287220001143cc2",
-       "sku": "MT112009",
-       "name": "椒鹽 $49",
-       "price": 49,
-       "priceLabel": "NT$49",
-       "qty": 45
-      },
-      {
-       "id": "6affc4310287220001143cc3",
-       "sku": "MT112010",
-       "name": "梅子 $49",
-       "price": 49,
-       "priceLabel": "NT$49",
-       "qty": 60
-      }
-     ]
-    },
-    {
-     "id": "6affc4306b1c11000110ebad",
-     "url": "https://www.mangotree.tw/products/mei-rih-sian-liang-chiang-gou-6affc4306b1c11000110ebad",
-     "name": "每日精選副餐",
-     "priceRange": "",
-     "soldOut": false,
-     "status": "active",
-     "quantity": 19,
-     "availableFrom": "2026-12-01T02:00:00.000Z",
-     "availableUntil": "2026-12-01T05:00:00.000Z",
-     "maxOrderQty": -1,
-     "items": [
-      {
-       "id": "6affc4319cd3530001d0af1d",
-       "sku": "MT112034",
-       "name": "焦糖海鹽奶茶 $55",
-       "price": 55,
-       "priceLabel": "NT$55",
-       "qty": 6
-      },
-      {
-       "id": "6affc4319cd3530001d0af20",
-       "sku": "MT112035",
-       "name": "蜂蜜檸檬 $55",
-       "price": 55,
-       "priceLabel": "NT$55",
-       "qty": 13
-      }
-     ]
-    },
-    {
-     "id": "6affc4306b1c11000110eb99",
-     "url": "https://www.mangotree.tw/products/mei-rih-sian-liang-chiang-gou-6affc4306b1c11000110eb99",
-     "name": "每日精選副餐",
-     "priceRange": "",
-     "soldOut": false,
-     "status": "active",
-     "quantity": 32,
-     "availableFrom": "2026-12-01T02:00:00.000Z",
-     "availableUntil": "2026-12-01T05:00:00.000Z",
-     "maxOrderQty": -1,
-     "items": [
-      {
-       "id": "6affc4319b6c8500015a1c40",
-       "sku": "MT112002",
-       "name": "愛文翡翠 $45",
-       "price": 45,
-       "priceLabel": "NT$45",
-       "qty": 15
-      },
-      {
-       "id": "6affc4319b6c8500015a1c41",
-       "sku": "MT112003",
-       "name": "柳丁翡翠 $45",
-       "price": 45,
-       "priceLabel": "NT$45",
-       "qty": 10
-      },
-      {
-       "id": "6affc4319b6c8500015a1c42",
-       "sku": "MT112004",
-       "name": "芭樂檸檬 $45",
-       "price": 45,
-       "priceLabel": "NT$45",
-       "qty": 5
-      },
-      {
-       "id": "6affc4319b6c8500015a1c44",
-       "sku": "MT112005",
-       "name": "巨峰葡萄 $45",
-       "price": 45,
-       "priceLabel": "NT$45",
-       "qty": 2
-      }
-     ]
-    },
-    {
-     "id": "6affc4306b1c11000110eb9b",
-     "url": "https://www.mangotree.tw/products/mei-rih-sian-liang-chiang-gou-6affc4306b1c11000110eb9b",
-     "name": "每日精選副餐",
-     "priceRange": "",
-     "soldOut": false,
-     "status": "active",
-     "quantity": 15,
-     "availableFrom": "2026-12-01T02:00:00.000Z",
-     "availableUntil": "2026-12-01T05:00:00.000Z",
-     "maxOrderQty": -1,
-     "items": [
-      {
-       "id": "6affc431ebfb89000183cbe0",
-       "sku": "MT112006",
-       "name": "嵐萃無糖高山烏龍茶 $60",
-       "price": 60,
-       "priceLabel": "NT$60",
-       "qty": 15
-      }
-     ]
-    },
-    {
-     "id": "6affc4306b1c11000110eba1",
-     "url": "https://www.mangotree.tw/products/mei-rih-sian-liang-chiang-gou-6affc4306b1c11000110eba1",
-     "name": "每日精選副餐",
-     "priceRange": "",
-     "soldOut": false,
-     "status": "active",
-     "quantity": 13,
-     "availableFrom": "2026-12-01T02:00:00.000Z",
-     "availableUntil": "2026-12-01T05:00:00.000Z",
-     "maxOrderQty": -1,
-     "items": [
-      {
-       "id": "6affc4319cd3530001d0af13",
-       "sku": "MT112011",
-       "name": "大甲奶油酥餅150g/1入\n\n $68",
-       "price": 68,
-       "priceLabel": "NT$68",
-       "qty": 7
-      },
-      {
-       "id": "6affc4319cd3530001d0af15",
-       "sku": "MT112012",
-       "name": "草莓蛋糕 38g/1入 $70",
-       "price": 70,
-       "priceLabel": "NT$70",
-       "qty": 6
-      }
-     ]
-    },
-    {
-     "id": "6affc4306b1c11000110eba3",
-     "url": "https://www.mangotree.tw/products/mei-rih-sian-liang-chiang-gou-6affc4306b1c11000110eba3",
-     "name": "每日精選副餐",
-     "priceRange": "",
-     "soldOut": false,
-     "status": "active",
-     "quantity": 152,
-     "availableFrom": "2026-12-01T02:00:00.000Z",
-     "availableUntil": "2026-12-01T05:00:00.000Z",
-     "maxOrderQty": -1,
-     "items": [
-      {
-       "id": "6affc431e7a53000015ec14a",
-       "sku": "MT112013",
-       "name": "金熊Q軟糖 80g/包 $43",
-       "price": 43,
-       "priceLabel": "NT$43",
-       "qty": 70
-      },
-      {
-       "id": "6affc431e7a53000015ec14b",
-       "sku": "MT112014",
-       "name": "葡萄風味Q軟糖 80g/包 $47",
-       "price": 47,
-       "priceLabel": "NT$47",
-       "qty": 82
-      }
-     ]
-    },
-    {
      "id": "6b08f168a1f0a90001736652",
      "url": "https://www.mangotree.tw/products/he-cha-lou-6b08f168a1f0a90001736652",
      "name": "鶴茶樓",
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 1530,
+     "quantity": 1488,
      "availableFrom": "2026-12-01T02:00:00.000Z",
      "availableUntil": "2026-12-01T05:00:00.000Z",
      "maxOrderQty": 0,
@@ -7119,7 +6819,7 @@
        "name": "白鶴烏龍 $35 / 無糖微冰",
        "price": 35,
        "priceLabel": "NT$35",
-       "qty": 30
+       "qty": 28
       },
       {
        "id": "6b08f16ca5fdc000015d22b2",
@@ -7135,7 +6835,7 @@
        "name": "黑鶴烏龍 $35 / 無糖微冰",
        "price": 35,
        "priceLabel": "NT$35",
-       "qty": 30
+       "qty": 27
       },
       {
        "id": "6b08f16ca5fdc000015d22b4",
@@ -7151,7 +6851,7 @@
        "name": "紅鶴烏龍 $40 / 無糖微冰",
        "price": 40,
        "priceLabel": "NT$40",
-       "qty": 30
+       "qty": 29
       },
       {
        "id": "6b08f16da5fdc000015d22b6",
@@ -7159,7 +6859,7 @@
        "name": "紅鶴烏龍 $40 / 微糖微冰",
        "price": 40,
        "priceLabel": "NT$40",
-       "qty": 30
+       "qty": 28
       },
       {
        "id": "6b08f16da5fdc000015d22b9",
@@ -7167,7 +6867,7 @@
        "name": "鶴頂紅茶 $35 / 無糖微冰",
        "price": 35,
        "priceLabel": "NT$35",
-       "qty": 30
+       "qty": 29
       },
       {
        "id": "6b08f16da5fdc000015d22ba",
@@ -7183,7 +6883,7 @@
        "name": "藝伎紅茶 $40 / 無糖微冰",
        "price": 40,
        "priceLabel": "NT$40",
-       "qty": 30
+       "qty": 29
       },
       {
        "id": "6b08f16da5fdc000015d22bc",
@@ -7191,7 +6891,7 @@
        "name": "藝伎紅茶 $40 / 微糖微冰",
        "price": 40,
        "priceLabel": "NT$40",
-       "qty": 30
+       "qty": 29
       },
       {
        "id": "6b08f16da5fdc000015d22bd",
@@ -7199,7 +6899,7 @@
        "name": "蘭香綠茶 $30 / 無糖微冰",
        "price": 30,
        "priceLabel": "NT$30",
-       "qty": 30
+       "qty": 29
       },
       {
        "id": "6b08f16da5fdc000015d22be",
@@ -7215,7 +6915,7 @@
        "name": "金萱青茶 $35 / 無糖微冰",
        "price": 35,
        "priceLabel": "NT$35",
-       "qty": 30
+       "qty": 28
       },
       {
        "id": "6b08f16ea5fdc000015d22c1",
@@ -7239,7 +6939,7 @@
        "name": "蕎麥茶王 $40 / 微糖微冰",
        "price": 40,
        "priceLabel": "NT$40",
-       "qty": 30
+       "qty": 29
       },
       {
        "id": "6b08f16ea5fdc000015d22c4",
@@ -7271,7 +6971,7 @@
        "name": "黑鶴烏龍奶茶 $55 / 微糖微冰",
        "price": 55,
        "priceLabel": "NT$55",
-       "qty": 30
+       "qty": 29
       },
       {
        "id": "6b08f16ea5fdc000015d22ca",
@@ -7311,7 +7011,7 @@
        "name": "紅鶴那堤 $70 / 無糖微冰",
        "price": 70,
        "priceLabel": "NT$70",
-       "qty": 30
+       "qty": 29
       },
       {
        "id": "6b08f16fa5fdc000015d22d4",
@@ -7327,7 +7027,7 @@
        "name": "鶴頂那堤 $65 / 無糖微冰",
        "price": 65,
        "priceLabel": "NT$65",
-       "qty": 30
+       "qty": 29
       },
       {
        "id": "6b08f16fa5fdc000015d22d8",
@@ -7343,7 +7043,7 @@
        "name": "綺夢那堤 $70 / 無糖微冰",
        "price": 70,
        "priceLabel": "NT$70",
-       "qty": 30
+       "qty": 29
       },
       {
        "id": "6b08f16fa5fdc000015d22dd",
@@ -7351,7 +7051,7 @@
        "name": "綺夢那堤 $70 / 微糖微冰",
        "price": 70,
        "priceLabel": "NT$70",
-       "qty": 30
+       "qty": 29
       },
       {
        "id": "6b08f16fa5fdc000015d22df",
@@ -7359,7 +7059,7 @@
        "name": "藝伎那堤 $70 / 無糖微冰",
        "price": 70,
        "priceLabel": "NT$70",
-       "qty": 30
+       "qty": 29
       },
       {
        "id": "6b08f170a5fdc000015d22e2",
@@ -7367,7 +7067,7 @@
        "name": "藝伎那堤 $70 / 微糖微冰",
        "price": 70,
        "priceLabel": "NT$70",
-       "qty": 30
+       "qty": 28
       },
       {
        "id": "6b08f170a5fdc000015d22e4",
@@ -7383,7 +7083,7 @@
        "name": "蕎麥那堤 $70 / 微糖微冰",
        "price": 70,
        "priceLabel": "NT$70",
-       "qty": 30
+       "qty": 29
       },
       {
        "id": "6b08f170a5fdc000015d22e8",
@@ -7391,7 +7091,7 @@
        "name": "蘋果鶴頂紅茶 $65 / 微糖微冰",
        "price": 65,
        "priceLabel": "NT$65",
-       "qty": 30
+       "qty": 27
       },
       {
        "id": "6b08f170a5fdc000015d22e9",
@@ -7407,7 +7107,7 @@
        "name": "蜜桃白鶴烏龍 $75 / 微糖微冰",
        "price": 75,
        "priceLabel": "NT$75",
-       "qty": 30
+       "qty": 27
       },
       {
        "id": "6b08f170a5fdc000015d22fc",
@@ -7415,7 +7115,7 @@
        "name": "荔枝白鶴烏龍(含茶凍) $75 / 微糖微冰",
        "price": 75,
        "priceLabel": "NT$75",
-       "qty": 30
+       "qty": 29
       },
       {
        "id": "6b08f170a5fdc000015d22fd",
@@ -7423,7 +7123,7 @@
        "name": "葡萄鶴頂紅茶(含茶凍) $80 / 微糖微冰",
        "price": 80,
        "priceLabel": "NT$80",
-       "qty": 30
+       "qty": 28
       },
       {
        "id": "6b08f171a5fdc000015d2300",
@@ -7447,7 +7147,7 @@
        "name": "貴妃烏龍凍紅鶴烏龍 $50 / 無糖微冰",
        "price": 50,
        "priceLabel": "NT$50",
-       "qty": 30
+       "qty": 28
       },
       {
        "id": "6b08f171a5fdc000015d2309",
@@ -7463,7 +7163,7 @@
        "name": "杏仁凍白鶴烏龍 $50 / 無糖微冰",
        "price": 50,
        "priceLabel": "NT$50",
-       "qty": 30
+       "qty": 28
       },
       {
        "id": "6b08f171a5fdc000015d230f",
@@ -7471,7 +7171,7 @@
        "name": "杏仁凍白鶴烏龍 $50 / 微糖微冰",
        "price": 50,
        "priceLabel": "NT$50",
-       "qty": 30
+       "qty": 29
       },
       {
        "id": "6b08f171a5fdc000015d2311",
@@ -7479,7 +7179,7 @@
        "name": "蕎麥粉粿蕎麥茶 $55 / 無糖微冰",
        "price": 55,
        "priceLabel": "NT$55",
-       "qty": 30
+       "qty": 28
       },
       {
        "id": "6b08f171a5fdc000015d2313",
@@ -7503,7 +7203,7 @@
        "name": "鶴記芝麻糊凍鶴頂那提 $85 / 微糖微冰",
        "price": 85,
        "priceLabel": "NT$85",
-       "qty": 30
+       "qty": 29
       },
       {
        "id": "6b08f172a5fdc000015d2341",
@@ -7519,7 +7219,7 @@
        "name": "鶴記鴛鴦凍奶茶 $75 / 微糖微冰",
        "price": 75,
        "priceLabel": "NT$75",
-       "qty": 30
+       "qty": 29
       }
      ]
     },
@@ -7530,7 +7230,7 @@
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 380,
+     "quantity": 354,
      "availableFrom": "2026-12-01T02:00:00.000Z",
      "availableUntil": "2026-12-01T05:00:00.000Z",
      "maxOrderQty": 0,
@@ -7541,7 +7241,7 @@
        "name": "1號餐 $95 / 雞塊+雞翅",
        "price": 95,
        "priceLabel": "NT$95",
-       "qty": 30
+       "qty": 29
       },
       {
        "id": "6b08f16fa5fdc000015d22d1",
@@ -7557,7 +7257,7 @@
        "name": "4號餐 $150 / 雞腿+雞塊+雞翅",
        "price": 150,
        "priceLabel": "NT$150",
-       "qty": 30
+       "qty": 29
       },
       {
        "id": "6b08f16fa5fdc000015d22d5",
@@ -7581,7 +7281,7 @@
        "name": "雞排 $80 / 單點",
        "price": 80,
        "priceLabel": "NT$80",
-       "qty": 30
+       "qty": 29
       },
       {
        "id": "6b08f16fa5fdc000015d22da",
@@ -7589,7 +7289,7 @@
        "name": "去骨腿排 $90 / 單點",
        "price": 90,
        "priceLabel": "NT$90",
-       "qty": 30
+       "qty": 27
       },
       {
        "id": "6b08f16fa5fdc000015d22dc",
@@ -7597,7 +7297,7 @@
        "name": "雞丁 $50 / 單點",
        "price": 50,
        "priceLabel": "NT$50",
-       "qty": 30
+       "qty": 27
       },
       {
        "id": "6b08f16fa5fdc000015d22e0",
@@ -7605,7 +7305,7 @@
        "name": "甜不辣 $40 / 單點",
        "price": 40,
        "priceLabel": "NT$40",
-       "qty": 30
+       "qty": 26
       },
       {
        "id": "6b08f170a5fdc000015d22e1",
@@ -7613,7 +7313,7 @@
        "name": "薯條 $45 / 單點",
        "price": 45,
        "priceLabel": "NT$45",
-       "qty": 30
+       "qty": 28
       },
       {
        "id": "6b08f170a5fdc000015d22e3",
@@ -7621,7 +7321,7 @@
        "name": "洋蔥圈 $50 / 單點",
        "price": 50,
        "priceLabel": "NT$50",
-       "qty": 30
+       "qty": 28
       },
       {
        "id": "6b08f170a5fdc000015d22e6",
@@ -7629,7 +7329,7 @@
        "name": "地瓜條 $45 / 單點",
        "price": 45,
        "priceLabel": "NT$45",
-       "qty": 30
+       "qty": 24
       },
       {
        "id": "6b08f170a5fdc000015d22e7",
@@ -7637,7 +7337,7 @@
        "name": "紅糖Q粑 $50 / 單點",
        "price": 50,
        "priceLabel": "NT$50",
-       "qty": 30
+       "qty": 28
       },
       {
        "id": "6b08f170a5fdc000015d22ea",
@@ -7645,7 +7345,7 @@
        "name": "煉乳麻糬 $35 / 單點",
        "price": 35,
        "priceLabel": "NT$35",
-       "qty": 30
+       "qty": 29
       }
      ]
     },
@@ -7656,7 +7356,7 @@
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 150,
+     "quantity": 128,
      "availableFrom": "2026-12-01T02:00:00.000Z",
      "availableUntil": "2026-12-01T05:00:00.000Z",
      "maxOrderQty": 0,
@@ -7683,7 +7383,7 @@
        "name": "主食 / 貝果佐甜醬 - 榛果可可 $59",
        "price": 59,
        "priceLabel": "NT$59",
-       "qty": 5
+       "qty": 4
       },
       {
        "id": "6b08f16a2f7c040001174251",
@@ -7707,7 +7407,7 @@
        "name": "主食 / 甜磚壓 - 藍莓 $55",
        "price": 55,
        "priceLabel": "NT$55",
-       "qty": 5
+       "qty": 1
       },
       {
        "id": "6b08f16a2f7c040001174258",
@@ -7723,7 +7423,7 @@
        "name": "主食 / 甜磚壓 - 花生 $64",
        "price": 64,
        "priceLabel": "NT$64",
-       "qty": 5
+       "qty": 4
       },
       {
        "id": "6b08f16a2f7c04000117425b",
@@ -7731,7 +7431,7 @@
        "name": "主食 / 起士口袋歐姆蛋 $65",
        "price": 65,
        "priceLabel": "NT$65",
-       "qty": 5
+       "qty": 0
       },
       {
        "id": "6b08f16b2f7c04000117426a",
@@ -7739,7 +7439,7 @@
        "name": "主食 / 鮪魚口袋歐姆蛋 $75",
        "price": 75,
        "priceLabel": "NT$75",
-       "qty": 5
+       "qty": 2
       },
       {
        "id": "6b08f16b2f7c04000117426b",
@@ -7747,7 +7447,7 @@
        "name": "主食 / 豬肉瑪芬堡加蛋 $75",
        "price": 75,
        "priceLabel": "NT$75",
-       "qty": 5
+       "qty": 3
       },
       {
        "id": "6b08f16b2f7c04000117426d",
@@ -7763,7 +7463,7 @@
        "name": "溫熱飲 / 莊園級拿鐵 $110",
        "price": 110,
        "priceLabel": "NT$110",
-       "qty": 5
+       "qty": 4
       },
       {
        "id": "6b08f16b2f7c040001174273",
@@ -7795,7 +7495,7 @@
        "name": "溫熱飲 / 精選英式奶茶 $70",
        "price": 70,
        "priceLabel": "NT$70",
-       "qty": 5
+       "qty": 3
       },
       {
        "id": "6b08f16c2f7c04000117427b",
@@ -7827,7 +7527,7 @@
        "name": "冰飲 / 美式黑咖啡 $75",
        "price": 75,
        "priceLabel": "NT$75",
-       "qty": 5
+       "qty": 4
       },
       {
        "id": "6b08f16d2f7c040001174281",
@@ -7883,7 +7583,7 @@
        "name": "冰飲 / 泰勒伯爵紅茶 $50",
        "price": 50,
        "priceLabel": "NT$50",
-       "qty": 5
+       "qty": 4
       },
       {
        "id": "6b08f16e2f7c0400011742b0",
@@ -7899,7 +7599,7 @@
        "name": "冰飲 / 水蜜桃蘋果茶 $65",
        "price": 65,
        "priceLabel": "NT$65",
-       "qty": 5
+       "qty": 4
       }
      ]
     },
@@ -7910,7 +7610,7 @@
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 120,
+     "quantity": 119,
      "availableFrom": "2026-12-01T02:00:00.000Z",
      "availableUntil": "2026-12-01T05:00:00.000Z",
      "maxOrderQty": 0,
@@ -7921,7 +7621,7 @@
        "name": "綜合麵線 $80",
        "price": 80,
        "priceLabel": "NT$80",
-       "qty": 30
+       "qty": 29
       },
       {
        "id": "6b08f16a3d92810001d52cc6",
@@ -7948,28 +7648,6 @@
        "qty": 30
       }
      ]
-    },
-    {
-     "id": "6b08ed06601b8200010d8abf",
-     "url": "https://www.mangotree.tw/products/mei-rih-sian-liang-chiang-gou-6b08ed06601b8200010d8abf",
-     "name": "每日精選副餐",
-     "priceRange": "",
-     "soldOut": false,
-     "status": "active",
-     "quantity": 96,
-     "availableFrom": "2026-12-01T02:00:00.000Z",
-     "availableUntil": "2026-12-01T05:00:00.000Z",
-     "maxOrderQty": -1,
-     "items": [
-      {
-       "id": "6b08ed0723cd830001ab6e2b",
-       "sku": "MT112701",
-       "name": "招牌三明治 $45",
-       "price": 45,
-       "priceLabel": "NT$45",
-       "qty": 96
-      }
-     ]
     }
    ]
   },
@@ -7988,6 +7666,148 @@
     "until": "2026-12-02T05:00:00.000Z"
    },
    "vendors": [
+    {
+     "id": "6affc4306b1c11000110eb9f",
+     "url": "https://www.mangotree.tw/products/mei-rih-sian-liang-chiang-gou-6affc4306b1c11000110eb9f",
+     "name": "每日精選副餐",
+     "priceRange": "",
+     "soldOut": false,
+     "status": "active",
+     "quantity": 89,
+     "availableFrom": "2026-12-02T02:00:00.000Z",
+     "availableUntil": "2026-12-02T05:00:00.000Z",
+     "maxOrderQty": -1,
+     "items": [
+      {
+       "id": "6affc4310287220001143cc2",
+       "sku": "MT112009",
+       "name": "椒鹽 $49",
+       "price": 49,
+       "priceLabel": "NT$49",
+       "qty": 34
+      },
+      {
+       "id": "6affc4310287220001143cc3",
+       "sku": "MT112010",
+       "name": "梅子 $49",
+       "price": 49,
+       "priceLabel": "NT$49",
+       "qty": 55
+      }
+     ]
+    },
+    {
+     "id": "6b08ed06601b8200010d8ac5",
+     "url": "https://www.mangotree.tw/products/mei-rih-sian-liang-chiang-gou-6b08ed06601b8200010d8ac5",
+     "name": "每日精選副餐",
+     "priceRange": "",
+     "soldOut": false,
+     "status": "active",
+     "quantity": 3,
+     "availableFrom": "2026-12-02T02:00:00.000Z",
+     "availableUntil": "2026-12-02T05:00:00.000Z",
+     "maxOrderQty": -1,
+     "items": [
+      {
+       "id": "6b08ed072f7c0400011706ab",
+       "sku": "MT112713",
+       "name": "乳酪塔原味 $45",
+       "price": 45,
+       "priceLabel": "NT$45",
+       "qty": 3
+      }
+     ]
+    },
+    {
+     "id": "6affc4306b1c11000110eb99",
+     "url": "https://www.mangotree.tw/products/mei-rih-sian-liang-chiang-gou-6affc4306b1c11000110eb99",
+     "name": "每日精選副餐",
+     "priceRange": "",
+     "soldOut": false,
+     "status": "active",
+     "quantity": 25,
+     "availableFrom": "2026-12-02T02:00:00.000Z",
+     "availableUntil": "2026-12-02T05:00:00.000Z",
+     "maxOrderQty": -1,
+     "items": [
+      {
+       "id": "6affc4319b6c8500015a1c40",
+       "sku": "MT112002",
+       "name": "愛文翡翠 $45",
+       "price": 45,
+       "priceLabel": "NT$45",
+       "qty": 14
+      },
+      {
+       "id": "6affc4319b6c8500015a1c41",
+       "sku": "MT112003",
+       "name": "柳丁翡翠 $45",
+       "price": 45,
+       "priceLabel": "NT$45",
+       "qty": 7
+      },
+      {
+       "id": "6affc4319b6c8500015a1c42",
+       "sku": "MT112004",
+       "name": "芭樂檸檬 $45",
+       "price": 45,
+       "priceLabel": "NT$45",
+       "qty": 4
+      }
+     ]
+    },
+    {
+     "id": "6affc4306b1c11000110eba1",
+     "url": "https://www.mangotree.tw/products/mei-rih-sian-liang-chiang-gou-6affc4306b1c11000110eba1",
+     "name": "每日精選副餐",
+     "priceRange": "",
+     "soldOut": false,
+     "status": "active",
+     "quantity": 5,
+     "availableFrom": "2026-12-02T02:00:00.000Z",
+     "availableUntil": "2026-12-02T05:00:00.000Z",
+     "maxOrderQty": -1,
+     "items": [
+      {
+       "id": "6affc4319cd3530001d0af15",
+       "sku": "MT112012",
+       "name": "草莓蛋糕 38g/1入 $70",
+       "price": 70,
+       "priceLabel": "NT$70",
+       "qty": 5
+      }
+     ]
+    },
+    {
+     "id": "6affc4306b1c11000110eba3",
+     "url": "https://www.mangotree.tw/products/mei-rih-sian-liang-chiang-gou-6affc4306b1c11000110eba3",
+     "name": "每日精選副餐",
+     "priceRange": "",
+     "soldOut": false,
+     "status": "active",
+     "quantity": 103,
+     "availableFrom": "2026-12-02T02:00:00.000Z",
+     "availableUntil": "2026-12-02T05:00:00.000Z",
+     "maxOrderQty": -1,
+     "items": [
+      {
+       "id": "6affc431e7a53000015ec14a",
+       "sku": "MT112013",
+       "name": "金熊Q軟糖 80g/包 $43",
+       "price": 43,
+       "priceLabel": "NT$43",
+       "qty": 24
+      },
+      {
+       "id": "6affc431e7a53000015ec14b",
+       "sku": "MT112014",
+       "name": "葡萄風味Q軟糖 80g/包 $47",
+       "price": 47,
+       "priceLabel": "NT$47",
+       "qty": 79
+      }
+     ]
+    },
     {
      "id": "6b08f168a1f0a9000173665a",
      "url": "https://www.mangotree.tw/products/jha-lao",
@@ -9872,7 +9692,7 @@
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 215,
+     "quantity": 205,
      "availableFrom": "2026-11-30T08:00:00.000Z",
      "availableUntil": "2026-12-01T05:00:00.000Z",
      "maxOrderQty": 0,
@@ -9883,7 +9703,7 @@
        "name": "悠畝檸萌青 $65 / 無糖微冰",
        "price": 65,
        "priceLabel": "NT$65",
-       "qty": 10
+       "qty": 9
       },
       {
        "id": "6b092f8803280300016aee8c",
@@ -9915,7 +9735,7 @@
        "name": "蘋果雪球凍 $75 / 無糖冰固定",
        "price": 75,
        "priceLabel": "NT$75",
-       "qty": 10
+       "qty": 9
       },
       {
        "id": "6b092f8c03280300016aef4f",
@@ -9947,7 +9767,7 @@
        "name": "悠畝青韻(青茶) $40 / 微糖微冰",
        "price": 40,
        "priceLabel": "NT$40",
-       "qty": 15
+       "qty": 12
       },
       {
        "id": "6b092f9003280300016af005",
@@ -9971,7 +9791,7 @@
        "name": "LuLu紅茶牛乳 $60 / 一分糖微冰",
        "price": 60,
        "priceLabel": "NT$60",
-       "qty": 10
+       "qty": 9
       },
       {
        "id": "6b092f9203280300016af08b",
@@ -9979,7 +9799,7 @@
        "name": "LuLu紅茶牛乳 $60 / 微糖微冰",
        "price": 60,
        "priceLabel": "NT$60",
-       "qty": 10
+       "qty": 8
       },
       {
        "id": "6b092f9303280300016af099",
@@ -9995,7 +9815,7 @@
        "name": "珍珠奶茶 $60 / 微糖微冰",
        "price": 60,
        "priceLabel": "NT$60",
-       "qty": 10
+       "qty": 8
       },
       {
        "id": "6b092f9503280300016af0cd",
@@ -10038,7 +9858,7 @@
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 186,
+     "quantity": 165,
      "availableFrom": "2026-11-30T08:00:00.000Z",
      "availableUntil": "2026-12-01T05:00:00.000Z",
      "maxOrderQty": 0,
@@ -10049,7 +9869,7 @@
        "name": "主食 / 鮮蝦抄手燃麵 $105",
        "price": 105,
        "priceLabel": "NT$105",
-       "qty": 25
+       "qty": 21
       },
       {
        "id": "6b092f9323cd830001ac73d2",
@@ -10057,7 +9877,7 @@
        "name": "主食 / 紅油抄手燃麵 $90",
        "price": 90,
        "priceLabel": "NT$90",
-       "qty": 15
+       "qty": 9
       },
       {
        "id": "6b092f9423cd830001ac73d4",
@@ -10081,7 +9901,7 @@
        "name": "主食 / 金蔥肉燥拌麵 $90",
        "price": 90,
        "priceLabel": "NT$90",
-       "qty": 15
+       "qty": 14
       },
       {
        "id": "6b092f9423cd830001ac73d9",
@@ -10089,7 +9909,7 @@
        "name": "主食 / 鮮肉餛飩湯麵 $99",
        "price": 99,
        "priceLabel": "NT$99",
-       "qty": 15
+       "qty": 12
       },
       {
        "id": "6b092f9523cd830001ac73da",
@@ -10097,7 +9917,7 @@
        "name": "主食 / 酸辣泡椒魚麵 $145",
        "price": 145,
        "priceLabel": "NT$145",
-       "qty": 5
+       "qty": 4
       },
       {
        "id": "6b092f9523cd830001ac73dc",
@@ -10113,7 +9933,7 @@
        "name": "小菜 / 紅油口水雞 $110",
        "price": 110,
        "priceLabel": "NT$110",
-       "qty": 3
+       "qty": 2
       },
       {
        "id": "6b092f9623cd830001ac73e1",
@@ -10129,7 +9949,7 @@
        "name": "小菜 / 炆火燙時蔬 $55",
        "price": 55,
        "priceLabel": "NT$55",
-       "qty": 5
+       "qty": 4
       },
       {
        "id": "6b092f9623cd830001ac73e4",
@@ -10153,7 +9973,7 @@
        "name": "小菜 / 醋溜木耳 $45",
        "price": 45,
        "priceLabel": "NT$45",
-       "qty": 10
+       "qty": 9
       },
       {
        "id": "6b092f9723cd830001ac73e9",
@@ -10177,7 +9997,7 @@
        "name": "小菜 / 梅漬蘿蔔 $45",
        "price": 45,
        "priceLabel": "NT$45",
-       "qty": 10
+       "qty": 9
       },
       {
        "id": "6b092f9823cd830001ac73ef",
@@ -10201,7 +10021,7 @@
        "name": "湯品 / 經典摃丸湯 $45",
        "price": 45,
        "priceLabel": "NT$45",
-       "qty": 5
+       "qty": 3
       }
      ]
     },
@@ -10212,7 +10032,7 @@
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 62,
+     "quantity": 49,
      "availableFrom": "2026-11-30T08:00:00.000Z",
      "availableUntil": "2026-12-01T05:00:00.000Z",
      "maxOrderQty": 0,
@@ -10223,7 +10043,7 @@
        "name": "照燒豬五花紫米餐盒 $135",
        "price": 135,
        "priceLabel": "NT$135",
-       "qty": 9
+       "qty": 8
       },
       {
        "id": "6b092f8846b9ad0001115888",
@@ -10231,7 +10051,7 @@
        "name": "蔥鹽舒肥雞胸紫米餐盒 $138",
        "price": 138,
        "priceLabel": "NT$138",
-       "qty": 9
+       "qty": 7
       },
       {
        "id": "6b092f8846b9ad000111588b",
@@ -10239,7 +10059,7 @@
        "name": "香蒜舒肥雞胸烤豆腐餐盒(無飯) $140",
        "price": 140,
        "priceLabel": "NT$140",
-       "qty": 10
+       "qty": 7
       },
       {
        "id": "6b092f8846b9ad00011158a0",
@@ -10247,7 +10067,7 @@
        "name": "照燒牛五花紫米餐盒 $140",
        "price": 140,
        "priceLabel": "NT$140",
-       "qty": 10
+       "qty": 8
       },
       {
        "id": "6b092f8846b9ad00011158ca",
@@ -10263,7 +10083,7 @@
        "name": "炙烤鯖魚烤豆腐餐盒(無飯) $140",
        "price": 140,
        "priceLabel": "NT$140",
-       "qty": 6
+       "qty": 5
       },
       {
        "id": "6b092f8846b9ad00011158d4",
@@ -10271,7 +10091,7 @@
        "name": "蔥鹽舒肥雞胸烤豆腐餐盒(無飯) $142",
        "price": 142,
        "priceLabel": "NT$142",
-       "qty": 4
+       "qty": 2
       },
       {
        "id": "6b092f8946b9ad00011158d9",
@@ -10279,7 +10099,7 @@
        "name": "炙烤鯖魚紫米餐盒 $135",
        "price": 135,
        "priceLabel": "NT$135",
-       "qty": 5
+       "qty": 3
       }
      ]
     },
@@ -10290,7 +10110,7 @@
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 290,
+     "quantity": 266,
      "availableFrom": "2026-11-30T08:00:00.000Z",
      "availableUntil": "2026-12-01T05:00:00.000Z",
      "maxOrderQty": 0,
@@ -10301,7 +10121,7 @@
        "name": "招牌鍋貼10個 $70",
        "price": 70,
        "priceLabel": "NT$70",
-       "qty": 33
+       "qty": 26
       },
       {
        "id": "6b092f8946b9ad00011158ef",
@@ -10309,7 +10129,7 @@
        "name": "招牌鍋貼15個 $105",
        "price": 105,
        "priceLabel": "NT$105",
-       "qty": 15
+       "qty": 13
       },
       {
        "id": "6b092f8946b9ad00011158f4",
@@ -10317,7 +10137,7 @@
        "name": "韭菜鍋貼10個 $70",
        "price": 70,
        "priceLabel": "NT$70",
-       "qty": 25
+       "qty": 24
       },
       {
        "id": "6b092f8946b9ad00011158fa",
@@ -10333,7 +10153,7 @@
        "name": "韓式辣味鍋貼10個 $70",
        "price": 70,
        "priceLabel": "NT$70",
-       "qty": 24
+       "qty": 22
       },
       {
        "id": "6b092f8946b9ad0001115900",
@@ -10341,7 +10161,7 @@
        "name": "韓式辣味鍋貼15個 $105",
        "price": 105,
        "priceLabel": "NT$105",
-       "qty": 15
+       "qty": 14
       },
       {
        "id": "6b092f8946b9ad0001115902",
@@ -10349,7 +10169,7 @@
        "name": "招牌水餃10顆 $70",
        "price": 70,
        "priceLabel": "NT$70",
-       "qty": 25
+       "qty": 23
       },
       {
        "id": "6b092f8946b9ad0001115903",
@@ -10381,7 +10201,7 @@
        "name": "玉米湯餃(8顆) $90",
        "price": 90,
        "priceLabel": "NT$90",
-       "qty": 20
+       "qty": 19
       },
       {
        "id": "6b092f8a46b9ad000111591a",
@@ -10389,7 +10209,7 @@
        "name": "酸辣湯 $35",
        "price": 35,
        "priceLabel": "NT$35",
-       "qty": 25
+       "qty": 21
       },
       {
        "id": "6b092f8a46b9ad000111593b",
@@ -10397,7 +10217,7 @@
        "name": "玉米濃湯 $35",
        "price": 35,
        "priceLabel": "NT$35",
-       "qty": 24
+       "qty": 21
       },
       {
        "id": "6b092f8a46b9ad0001115940",
@@ -10405,7 +10225,7 @@
        "name": "原塊花枝魚丸湯 $40",
        "price": 40,
        "priceLabel": "NT$40",
-       "qty": 25
+       "qty": 24
       }
      ]
     },
@@ -10416,7 +10236,7 @@
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 24,
+     "quantity": 5,
      "availableFrom": "2026-11-30T08:00:00.000Z",
      "availableUntil": "2026-12-01T05:00:00.000Z",
      "maxOrderQty": 0,
@@ -10427,7 +10247,7 @@
        "name": "阿婆醬油雞 $125",
        "price": 125,
        "priceLabel": "NT$125",
-       "qty": 5
+       "qty": 0
       },
       {
        "id": "6b092f87cbf65d0001188aaa",
@@ -10435,7 +10255,7 @@
        "name": "糖醋鍋包肉 $125",
        "price": 125,
        "priceLabel": "NT$125",
-       "qty": 4
+       "qty": 0
       },
       {
        "id": "6b092f89cbf65d0001188b35",
@@ -10443,7 +10263,7 @@
        "name": "懷舊五香控肉 $125",
        "price": 125,
        "priceLabel": "NT$125",
-       "qty": 5
+       "qty": 0
       },
       {
        "id": "6b092f8bcbf65d0001188b69",
@@ -10451,7 +10271,7 @@
        "name": "醬香乾蒸雞 $120",
        "price": 120,
        "priceLabel": "NT$120",
-       "qty": 5
+       "qty": 1
       },
       {
        "id": "6b092f8dcbf65d0001188ba1",
@@ -10459,7 +10279,7 @@
        "name": "九層爆炒豬 $120",
        "price": 120,
        "priceLabel": "NT$120",
-       "qty": 5
+       "qty": 4
       }
      ]
     }
@@ -11159,7 +10979,7 @@
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 110,
+     "quantity": 109,
      "availableFrom": "2026-12-01T08:00:00.000Z",
      "availableUntil": "2026-12-02T05:00:00.000Z",
      "maxOrderQty": 0,
@@ -11210,7 +11030,7 @@
        "name": "鐵板牛肉飯便當 $120",
        "price": 120,
        "priceLabel": "NT$120",
-       "qty": 10
+       "qty": 9
       },
       {
        "id": "6b092f8c73478200015f3f52",
@@ -13143,43 +12963,13 @@
    },
    "vendors": [
     {
-     "id": "6b094658601b8200010d9c2b",
-     "url": "https://www.mangotree.tw/products/shih-sing-shuei-guo-hang-6b094658601b8200010d9c2b",
-     "name": "十興水果行",
-     "priceRange": "",
-     "soldOut": false,
-     "status": "active",
-     "quantity": 15,
-     "availableFrom": "2026-12-01T04:00:00.000Z",
-     "availableUntil": "2026-12-01T08:00:00.000Z",
-     "maxOrderQty": 0,
-     "items": [
-      {
-       "id": "6b09466323cd830001acc64f",
-       "sku": "MD193001",
-       "name": "水果小確幸(2樣、圓盒) $40",
-       "price": 45,
-       "priceLabel": "NT$45",
-       "qty": 15
-      },
-      {
-       "id": "6b09466323cd830001acc651",
-       "sku": "MD193002",
-       "name": "清爽獨饗盒(3樣、方盒) $65",
-       "price": 80,
-       "priceLabel": "NT$80",
-       "qty": 0
-      }
-     ]
-    },
-    {
      "id": "6b0945eca1f0a90001737dbb",
      "url": "https://www.mangotree.tw/products/tangerine",
      "name": "橘品",
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 290,
+     "quantity": 216,
      "availableFrom": "2026-12-01T04:00:00.000Z",
      "availableUntil": "2026-12-01T08:00:00.000Z",
      "maxOrderQty": 0,
@@ -13190,7 +12980,7 @@
        "name": "百香QQ $60 / 微糖微冰",
        "price": 60,
        "priceLabel": "NT$60",
-       "qty": 10
+       "qty": 8
       },
       {
        "id": "6b0945fa2f7c04000118599a",
@@ -13206,7 +12996,7 @@
        "name": "洛神花茶 $40 / 微糖微冰",
        "price": 40,
        "priceLabel": "NT$40",
-       "qty": 10
+       "qty": 7
       },
       {
        "id": "6b0945fa2f7c0400011859af",
@@ -13222,7 +13012,7 @@
        "name": "香麥紅茶 $30 / 微糖微冰",
        "price": 30,
        "priceLabel": "NT$30",
-       "qty": 10
+       "qty": 5
       },
       {
        "id": "6b0945fa2f7c0400011859b4",
@@ -13230,7 +13020,7 @@
        "name": "蜜香紅茶 $35 / 無糖微冰",
        "price": 35,
        "priceLabel": "NT$35",
-       "qty": 10
+       "qty": 0
       },
       {
        "id": "6b0945fa2f7c0400011859c0",
@@ -13238,7 +13028,7 @@
        "name": "綠茶 $35 / 微糖微冰",
        "price": 35,
        "priceLabel": "NT$35",
-       "qty": 20
+       "qty": 1
       },
       {
        "id": "6b0945fa2f7c0400011859c2",
@@ -13246,7 +13036,7 @@
        "name": "綠茶 $35 / 無糖微冰",
        "price": 35,
        "priceLabel": "NT$35",
-       "qty": 20
+       "qty": 15
       },
       {
        "id": "6b0945fb2f7c0400011859c3",
@@ -13254,7 +13044,7 @@
        "name": "小珍珠奶茶 $55 / 微糖微冰",
        "price": 55,
        "priceLabel": "NT$55",
-       "qty": 10
+       "qty": 8
       },
       {
        "id": "6b0945fb2f7c0400011859d1",
@@ -13262,7 +13052,7 @@
        "name": "小珍珠奶茶 $55 / 無糖微冰",
        "price": 55,
        "priceLabel": "NT$55",
-       "qty": 10
+       "qty": 5
       },
       {
        "id": "6b0945fb2f7c0400011859d4",
@@ -13270,7 +13060,7 @@
        "name": "多多綠茶 $50 / 微糖微冰",
        "price": 50,
        "priceLabel": "NT$50",
-       "qty": 10
+       "qty": 9
       },
       {
        "id": "6b0945fb2f7c0400011859d7",
@@ -13278,7 +13068,7 @@
        "name": "多多綠茶 $50 / 無糖微冰",
        "price": 50,
        "priceLabel": "NT$50",
-       "qty": 10
+       "qty": 9
       },
       {
        "id": "6b0945fb2f7c0400011859da",
@@ -13286,7 +13076,7 @@
        "name": "冬瓜檸檬 $60 / 微糖微冰",
        "price": 60,
        "priceLabel": "NT$60",
-       "qty": 10
+       "qty": 8
       },
       {
        "id": "6b0945fb2f7c0400011859de",
@@ -13302,7 +13092,7 @@
        "name": "椰果奶綠 $55 / 微糖微冰",
        "price": 55,
        "priceLabel": "NT$55",
-       "qty": 10
+       "qty": 7
       },
       {
        "id": "6b0945fb2f7c0400011859e4",
@@ -13310,7 +13100,7 @@
        "name": "椰果奶綠 $55 / 無糖微冰",
        "price": 55,
        "priceLabel": "NT$55",
-       "qty": 10
+       "qty": 8
       },
       {
        "id": "6b0945fb2f7c0400011859e7",
@@ -13334,7 +13124,7 @@
        "name": "冬瓜青茶 $40 / 微糖微冰",
        "price": 40,
        "priceLabel": "NT$40",
-       "qty": 10
+       "qty": 7
       },
       {
        "id": "6b0945fc2f7c0400011859ec",
@@ -13350,7 +13140,7 @@
        "name": "梅子綠茶 $50 / 微糖微冰",
        "price": 50,
        "priceLabel": "NT$50",
-       "qty": 10
+       "qty": 7
       },
       {
        "id": "6b0945fc2f7c040001185a01",
@@ -13358,7 +13148,7 @@
        "name": "梅子綠茶 $50 / 無糖微冰",
        "price": 50,
        "priceLabel": "NT$50",
-       "qty": 10
+       "qty": 6
       },
       {
        "id": "6b0945fc2f7c040001185a10",
@@ -13366,7 +13156,7 @@
        "name": "泰式奶茶 $60 / 固定甜冰",
        "price": 60,
        "priceLabel": "NT$60",
-       "qty": 10
+       "qty": 8
       },
       {
        "id": "6b0945fc2f7c040001185a1f",
@@ -13390,7 +13180,7 @@
        "name": "烏龍奶蓋 $60 / 無糖微冰",
        "price": 60,
        "priceLabel": "NT$60",
-       "qty": 10
+       "qty": 9
       },
       {
        "id": "6b0945fd2f7c040001185a2e",
@@ -13398,7 +13188,7 @@
        "name": "鳳梨青茶 $60 / 固定甜冰",
        "price": 60,
        "priceLabel": "NT$60",
-       "qty": 10
+       "qty": 9
       }
      ]
     },
@@ -13409,7 +13199,7 @@
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 85,
+     "quantity": 55,
      "availableFrom": "2026-12-01T04:00:00.000Z",
      "availableUntil": "2026-12-01T08:00:00.000Z",
      "maxOrderQty": 0,
@@ -13420,7 +13210,7 @@
        "name": "無油煎釀豆腐豬 $150",
        "price": 150,
        "priceLabel": "NT$150",
-       "qty": 10
+       "qty": 9
       },
       {
        "id": "6b0945fc23cd830001acbe57",
@@ -13428,7 +13218,7 @@
        "name": "烤魚+椒鹽雞胸 $165",
        "price": 165,
        "priceLabel": "NT$165",
-       "qty": 35
+       "qty": 22
       },
       {
        "id": "6b0945fc23cd830001acbe59",
@@ -13436,7 +13226,7 @@
        "name": "烤魚+嫩薑豬 $165",
        "price": 165,
        "priceLabel": "NT$165",
-       "qty": 15
+       "qty": 12
       },
       {
        "id": "6b0945fc23cd830001acbe5b",
@@ -13444,7 +13234,7 @@
        "name": "清滷雞腿 $140",
        "price": 140,
        "priceLabel": "NT$140",
-       "qty": 15
+       "qty": 3
       },
       {
        "id": "6b0945fc23cd830001acbe5c",
@@ -13452,7 +13242,7 @@
        "name": "四季田園餐(方便素) $130",
        "price": 130,
        "priceLabel": "NT$130",
-       "qty": 10
+       "qty": 9
       }
      ]
     },
@@ -13463,7 +13253,7 @@
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 160,
+     "quantity": 111,
      "availableFrom": "2026-12-01T04:00:00.000Z",
      "availableUntil": "2026-12-01T08:00:00.000Z",
      "maxOrderQty": 0,
@@ -13474,7 +13264,7 @@
        "name": "瘦肉粥 $85",
        "price": 85,
        "priceLabel": "NT$85",
-       "qty": 10
+       "qty": 4
       },
       {
        "id": "6b0945ef2f7c040001185834",
@@ -13482,7 +13272,7 @@
        "name": "皮蛋瘦肉粥 $95",
        "price": 95,
        "priceLabel": "NT$95",
-       "qty": 30
+       "qty": 9
       },
       {
        "id": "6b0945ef2f7c040001185835",
@@ -13490,7 +13280,7 @@
        "name": "生滾牛肉粥 $105",
        "price": 105,
        "priceLabel": "NT$105",
-       "qty": 20
+       "qty": 19
       },
       {
        "id": "6b0945ef2f7c040001185838",
@@ -13498,7 +13288,7 @@
        "name": "貢丸瘦肉粥 $90",
        "price": 90,
        "priceLabel": "NT$90",
-       "qty": 20
+       "qty": 19
       },
       {
        "id": "6b0945f02f7c040001185839",
@@ -13506,7 +13296,7 @@
        "name": "貢丸烏龍麵 $90",
        "price": 90,
        "priceLabel": "NT$90",
-       "qty": 10
+       "qty": 9
       },
       {
        "id": "6b0945f02f7c04000118583a",
@@ -13514,7 +13304,7 @@
        "name": "牛肉烏龍麵 $105",
        "price": 105,
        "priceLabel": "NT$105",
-       "qty": 10
+       "qty": 8
       },
       {
        "id": "6b0945f02f7c04000118583c",
@@ -13522,7 +13312,7 @@
        "name": "海鮮烏龍麵 $110",
        "price": 110,
        "priceLabel": "NT$110",
-       "qty": 10
+       "qty": 7
       },
       {
        "id": "6b0945f02f7c040001185840",
@@ -13538,7 +13328,7 @@
        "name": "瘦肉意麵 $85",
        "price": 85,
        "priceLabel": "NT$85",
-       "qty": 10
+       "qty": 5
       },
       {
        "id": "6b0945f12f7c040001185844",
@@ -13546,7 +13336,7 @@
        "name": "牛肉意麵 $105",
        "price": 105,
        "priceLabel": "NT$105",
-       "qty": 10
+       "qty": 9
       },
       {
        "id": "6b0945f12f7c040001185846",
@@ -13554,7 +13344,7 @@
        "name": "海鮮意麵 $110",
        "price": 110,
        "priceLabel": "NT$110",
-       "qty": 10
+       "qty": 6
       },
       {
        "id": "6b0945f12f7c04000118584a",
@@ -13562,7 +13352,7 @@
        "name": "吻魚瘦肉粥 $95",
        "price": 95,
        "priceLabel": "NT$95",
-       "qty": 10
+       "qty": 6
       }
      ]
     },
@@ -13573,7 +13363,7 @@
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 820,
+     "quantity": 702,
      "availableFrom": "2026-12-01T04:00:00.000Z",
      "availableUntil": "2026-12-01T08:00:00.000Z",
      "maxOrderQty": 0,
@@ -13584,7 +13374,7 @@
        "name": "炒飯 / 肉絲炒飯 $80",
        "price": 80,
        "priceLabel": "NT$80",
-       "qty": 20
+       "qty": 8
       },
       {
        "id": "6b0945f323cd830001acbbe7",
@@ -13592,7 +13382,7 @@
        "name": "炒飯 / 雞柳炒飯 $80",
        "price": 80,
        "priceLabel": "NT$80",
-       "qty": 20
+       "qty": 17
       },
       {
        "id": "6b0945f323cd830001acbbe9",
@@ -13600,7 +13390,7 @@
        "name": "炒飯 / 香腸炒飯 $80",
        "price": 80,
        "priceLabel": "NT$80",
-       "qty": 20
+       "qty": 15
       },
       {
        "id": "6b0945f323cd830001acbbeb",
@@ -13608,7 +13398,7 @@
        "name": "炒飯 / 鳳梨蝦仁炒飯 $90",
        "price": 90,
        "priceLabel": "NT$90",
-       "qty": 20
+       "qty": 11
       },
       {
        "id": "6b0945f323cd830001acbbed",
@@ -13616,7 +13406,7 @@
        "name": "炒飯 / 牛肉炒飯 $90",
        "price": 90,
        "priceLabel": "NT$90",
-       "qty": 20
+       "qty": 14
       },
       {
        "id": "6b0945f323cd830001acbbf1",
@@ -13624,7 +13414,7 @@
        "name": "炒飯 / 羊肉炒飯 $90",
        "price": 90,
        "priceLabel": "NT$90",
-       "qty": 20
+       "qty": 15
       },
       {
        "id": "6b0945f323cd830001acbbfa",
@@ -13632,7 +13422,7 @@
        "name": "炒麵 / 肉絲炒麵 $80",
        "price": 80,
        "priceLabel": "NT$80",
-       "qty": 20
+       "qty": 9
       },
       {
        "id": "6b0945f323cd830001acbbfd",
@@ -13640,7 +13430,7 @@
        "name": "炒麵 / 鴨肉炒麵 $80",
        "price": 80,
        "priceLabel": "NT$80",
-       "qty": 20
+       "qty": 9
       },
       {
        "id": "6b0945f323cd830001acbc07",
@@ -13648,7 +13438,7 @@
        "name": "炒麵 / 什錦炒麵 $90",
        "price": 90,
        "priceLabel": "NT$90",
-       "qty": 20
+       "qty": 17
       },
       {
        "id": "6b0945f323cd830001acbc0d",
@@ -13656,7 +13446,7 @@
        "name": "炒麵 / 牛肉炒麵 $90",
        "price": 90,
        "priceLabel": "NT$90",
-       "qty": 20
+       "qty": 19
       },
       {
        "id": "6b0945f323cd830001acbc12",
@@ -13664,7 +13454,7 @@
        "name": "炒麵 / 羊肉炒麵 $90",
        "price": 90,
        "priceLabel": "NT$90",
-       "qty": 20
+       "qty": 17
       },
       {
        "id": "6b0945f423cd830001acbc14",
@@ -13672,7 +13462,7 @@
        "name": "燴飯 / 肉絲燴飯 $80",
        "price": 80,
        "priceLabel": "NT$80",
-       "qty": 20
+       "qty": 19
       },
       {
        "id": "6b0945f423cd830001acbc16",
@@ -13680,7 +13470,7 @@
        "name": "燴飯 / 雞柳燴飯 $80",
        "price": 80,
        "priceLabel": "NT$80",
-       "qty": 20
+       "qty": 18
       },
       {
        "id": "6b0945f423cd830001acbc18",
@@ -13688,7 +13478,7 @@
        "name": "燴飯 / 什錦燴飯 $90",
        "price": 90,
        "priceLabel": "NT$90",
-       "qty": 20
+       "qty": 18
       },
       {
        "id": "6b0945f423cd830001acbc1a",
@@ -13696,7 +13486,7 @@
        "name": "燴飯 / 牛肉燴飯 $90",
        "price": 90,
        "priceLabel": "NT$90",
-       "qty": 20
+       "qty": 14
       },
       {
        "id": "6b0945f423cd830001acbc1c",
@@ -13704,7 +13494,7 @@
        "name": "湯麵 / 鍋燒意麵 $90",
        "price": 90,
        "priceLabel": "NT$90",
-       "qty": 20
+       "qty": 16
       },
       {
        "id": "6b0945f423cd830001acbc1f",
@@ -13712,7 +13502,7 @@
        "name": "湯麵 / 鍋燒烏龍麵 $90",
        "price": 90,
        "priceLabel": "NT$90",
-       "qty": 20
+       "qty": 19
       },
       {
        "id": "6b0945f423cd830001acbc21",
@@ -13736,7 +13526,7 @@
        "name": "湯麵 / 魷魚羹麵 $70",
        "price": 70,
        "priceLabel": "NT$70",
-       "qty": 20
+       "qty": 19
       },
       {
        "id": "6b0945f423cd830001acbc2f",
@@ -13752,7 +13542,7 @@
        "name": "湯麵 / 餛飩湯麵 $80",
        "price": 80,
        "priceLabel": "NT$80",
-       "qty": 20
+       "qty": 19
       },
       {
        "id": "6b0945f423cd830001acbc33",
@@ -13768,7 +13558,7 @@
        "name": "湯 / 骨仔肉湯 $50",
        "price": 50,
        "priceLabel": "NT$50",
-       "qty": 20
+       "qty": 15
       },
       {
        "id": "6b0945f523cd830001acbc38",
@@ -13784,7 +13574,7 @@
        "name": "湯 / 青菜豆腐湯 $40",
        "price": 40,
        "priceLabel": "NT$40",
-       "qty": 20
+       "qty": 19
       },
       {
        "id": "6b0945f523cd830001acbc42",
@@ -13800,7 +13590,7 @@
        "name": "湯 / 綜合湯（骨仔肉+魚羹）$60",
        "price": 60,
        "priceLabel": "NT$60",
-       "qty": 20
+       "qty": 17
       },
       {
        "id": "6b0945f523cd830001acbc71",
@@ -13808,7 +13598,7 @@
        "name": "湯 / 魷魚羹湯 $50",
        "price": 50,
        "priceLabel": "NT$50",
-       "qty": 20
+       "qty": 19
       },
       {
        "id": "6b0945f523cd830001acbc72",
@@ -13816,7 +13606,7 @@
        "name": "乾 / 招牌乾麵 $55",
        "price": 55,
        "priceLabel": "NT$55",
-       "qty": 20
+       "qty": 19
       },
       {
        "id": "6b0945f523cd830001acbc74",
@@ -13824,7 +13614,7 @@
        "name": "乾 / 紅油抄手+麵 $85",
        "price": 85,
        "priceLabel": "NT$85",
-       "qty": 20
+       "qty": 19
       },
       {
        "id": "6b0945f623cd830001acbc78",
@@ -13832,7 +13622,7 @@
        "name": "乾 / 紅油抄手 $70",
        "price": 70,
        "priceLabel": "NT$70",
-       "qty": 20
+       "qty": 16
       },
       {
        "id": "6b0945f623cd830001acbc7a",
@@ -13840,7 +13630,7 @@
        "name": "乾 / 魯肉飯 $40",
        "price": 40,
        "priceLabel": "NT$40",
-       "qty": 20
+       "qty": 17
       },
       {
        "id": "6b0945f623cd830001acbc7f",
@@ -13848,7 +13638,7 @@
        "name": "乾 / 魯肉飯+蛋 $55",
        "price": 55,
        "priceLabel": "NT$55",
-       "qty": 20
+       "qty": 18
       },
       {
        "id": "6b0945f623cd830001acbc82",
@@ -13864,7 +13654,7 @@
        "name": "蔬菜(鍋邊素) / 炒麵 $80",
        "price": 80,
        "priceLabel": "NT$80",
-       "qty": 20
+       "qty": 19
       },
       {
        "id": "6b0945f623cd830001acbc87",
@@ -13880,7 +13670,7 @@
        "name": "小菜 / 燙青菜 $40",
        "price": 40,
        "priceLabel": "NT$40",
-       "qty": 20
+       "qty": 11
       },
       {
        "id": "6b0945f623cd830001acbc90",
@@ -13915,7 +13705,7 @@
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 200,
+     "quantity": 81,
      "availableFrom": "2026-12-01T04:00:00.000Z",
      "availableUntil": "2026-12-01T08:00:00.000Z",
      "maxOrderQty": 0,
@@ -13926,7 +13716,7 @@
        "name": "招牌醬烤雞腿 $135",
        "price": 135,
        "priceLabel": "NT$135",
-       "qty": 40
+       "qty": 0
       },
       {
        "id": "6b0945f623cd830001acbc80",
@@ -13934,7 +13724,7 @@
        "name": "嚴選雙拼(雞腿+豬排) $130",
        "price": 130,
        "priceLabel": "NT$130",
-       "qty": 40
+       "qty": 0
       },
       {
        "id": "6b0945f623cd830001acbc83",
@@ -13942,7 +13732,7 @@
        "name": "蒜味美乃滋烤雞胸 $125",
        "price": 125,
        "priceLabel": "NT$125",
-       "qty": 40
+       "qty": 25
       },
       {
        "id": "6b0945f623cd830001acbc86",
@@ -13950,7 +13740,7 @@
        "name": "經典鹹豬肉 $120",
        "price": 120,
        "priceLabel": "NT$120",
-       "qty": 40
+       "qty": 26
       },
       {
        "id": "6b0945f623cd830001acbc88",
@@ -13958,7 +13748,37 @@
        "name": "義式香烤鱸魚 $145",
        "price": 145,
        "priceLabel": "NT$145",
-       "qty": 40
+       "qty": 30
+      }
+     ]
+    },
+    {
+     "id": "6b094658601b8200010d9c2b",
+     "url": "https://www.mangotree.tw/products/shih-sing-shuei-guo-hang-6b094658601b8200010d9c2b",
+     "name": "十興水果行",
+     "priceRange": "",
+     "soldOut": false,
+     "status": "active",
+     "quantity": 0,
+     "availableFrom": "2026-12-01T04:00:00.000Z",
+     "availableUntil": "2026-12-01T08:00:00.000Z",
+     "maxOrderQty": -1,
+     "items": [
+      {
+       "id": "6b09466323cd830001acc64f",
+       "sku": "MD193001",
+       "name": "水果小確幸(2樣、圓盒) $40",
+       "price": 45,
+       "priceLabel": "NT$45",
+       "qty": 0
+      },
+      {
+       "id": "6b09466323cd830001acc651",
+       "sku": "MD193002",
+       "name": "清爽獨饗盒(3樣、方盒) $65",
+       "price": 80,
+       "priceLabel": "NT$80",
+       "qty": 0
       }
      ]
     }
@@ -14016,10 +13836,10 @@
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 330,
+     "quantity": 290,
      "availableFrom": "2026-12-02T04:00:00.000Z",
      "availableUntil": "2026-12-02T08:00:00.000Z",
-     "maxOrderQty": 0,
+     "maxOrderQty": -1,
      "items": [
       {
        "id": "6b09460a23cd830001acbf83",
@@ -14054,17 +13874,17 @@
        "qty": 20
       },
       {
-       "id": "6b09460b23cd830001acbf8b",
-       "sku": "MD259005",
-       "name": "蘋果玉露青 $70 / 一分糖微冰",
+       "id": "6b09460b23cd830001acbf8d",
+       "sku": "MD259006",
+       "name": "蘋果玉露青 $70 / 微糖微冰",
        "price": 70,
        "priceLabel": "NT$70",
        "qty": 10
       },
       {
-       "id": "6b09460b23cd830001acbf8d",
-       "sku": "MD259006",
-       "name": "蘋果玉露青 $70 / 微糖微冰",
+       "id": "6b09460b23cd830001acbf8b",
+       "sku": "MD259005",
+       "name": "蘋果玉露青 $70 / 一分糖微冰",
        "price": 70,
        "priceLabel": "NT$70",
        "qty": 10
@@ -14115,38 +13935,6 @@
        "name": "烤糖蕎麥凍奶青 $75 / 微糖微冰",
        "price": 75,
        "priceLabel": "NT$75",
-       "qty": 10
-      },
-      {
-       "id": "6b09460d23cd830001acbf9f",
-       "sku": "MD259013",
-       "name": "紅茶拿鐵 $70 / 無糖微冰",
-       "price": 70,
-       "priceLabel": "NT$70",
-       "qty": 10
-      },
-      {
-       "id": "6b09460d23cd830001acbfa1",
-       "sku": "MD259014",
-       "name": "紅茶拿鐵 $70 / 微糖微冰",
-       "price": 70,
-       "priceLabel": "NT$70",
-       "qty": 10
-      },
-      {
-       "id": "6b09460d23cd830001acbfa2",
-       "sku": "MD259015",
-       "name": "鐵觀音拿鐵 $70 / 無糖微冰",
-       "price": 70,
-       "priceLabel": "NT$70",
-       "qty": 10
-      },
-      {
-       "id": "6b09460d23cd830001acbfa5",
-       "sku": "MD259016",
-       "name": "鐵觀音拿鐵 $70 / 微糖微冰",
-       "price": 70,
-       "priceLabel": "NT$70",
        "qty": 10
       },
       {

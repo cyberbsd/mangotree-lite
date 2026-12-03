@@ -115,3 +115,31 @@ chip (tap to show them dimmed). On open, the page and the popup select the open 
 soonest, or, if nothing is open, the one that opens next. The selection is re-evaluated every minute,
 so a slot that closes while the page is open drops out. A `#lunch:wed` deep link from a reminder is
 honoured once and then removed from the URL. Basket lines for an expired slot are discarded.
+
+## Order ledger (訂單帳本)
+
+Records order number, date, items, price, store credit and amount paid, with a monthly summary.
+The ledger stays local (extension storage, or `data/ledger.json` for the CLI). It is never committed:
+this repository is public.
+
+* **Automatic:** whenever an order page `www.mangotree.tw/orders/...` opens in Chrome with the extension,
+  the order is parsed and stored (toast 📒 at the bottom). That covers the confirmation page after checkout
+  and any order opened from the member centre or the confirmation e-mail, so phone orders are picked up
+  by opening them once on the desktop. A collapsed item list is filled in as soon as it is expanded.
+* **Popup 📒:** month tabs, totals (訂單 / 件數 / 商品金額 / 購物金折抵 / 運費 / 實付), each order with its
+  lines, **＋ 手動新增** (same order number adds another line), **匯出 Excel**, JSON backup / import.
+* **Excel layout:** `月報` (one row per month, COUNTIF/SUMIF formulas + total row), one sheet per month
+  (line items + 商品金額 / 購物金 / 運費 / 實付), `訂單` (one row per order), `明細` (one row per item).
+  Order numbers are stored as text so Excel keeps all 17 digits.
+* **CLI:**
+
+```bash
+node src/ledger.js add --order 20261203075952668 --date "2026-12-03 03:59PM" --vendor 祿哥乾拌麵 \
+  --item '椒麻有機皮蛋肉臊麵(招牌推薦) $96' --price 96 --credit 96 --status 訂單處理中
+node src/ledger.js import mangotree-ledger-<ts>.json   # merge a backup exported from the extension
+node src/ledger.js list
+node src/ledger.js export                              # → data/ledger.xlsx
+```
+
+`extension/lib/xlsx.full.min.js` is SheetJS Community Edition 0.18.5 (Apache-2.0, `extension/lib/xlsx.LICENSE`),
+used only to write files.

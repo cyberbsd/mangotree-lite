@@ -9,7 +9,8 @@
     "scrape": "node src/cli.js scrape",
     "login": "node src/cli.js login",
     "remind": "node src/cli.js remind",
-    "order": "node src/cli.js order"
+    "order": "node src/cli.js order",
+    "ledger": "node src/ledger.js"
   },
   "dependencies": {
     "dotenv": "^16.4.5",

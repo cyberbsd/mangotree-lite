@@ -22,6 +22,15 @@
 <div class="row"><label><input type="checkbox" id="autoSubmit"> 自動按最後的送出按鈕 <small>（第一次先不要勾，確認流程沒問題再開）</small></label></div>
 <div class="row"><label><input type="checkbox" id="recordNet"> 記錄官網 API 呼叫（除錯用）</label> <button id="dump" type="button" style="background:#888">匯出紀錄</button></div>
 <label>結帳備註（注意事項欄）</label><textarea id="note" rows="2"></textarea>
+<h3 style="margin:18px 0 4px">加班便當記帳</h3>
+<label>訂餐人員 <small>（一行一位；購物籃每一項可指定是誰的）</small></label><textarea id="people" rows="4" placeholder="阿明&#10;小華&#10;小美"></textarea>
+<label>預設人員 <small>（新加入購物籃的品項）</small></label><input type="text" id="me" placeholder="阿明">
+<label>公司補助（每人每筆訂單，NT$）<small> 0＝不計補助</small></label><input type="number" id="subsidy" min="0" step="1">
+<label>補助適用餐別 <small>（不知道餐別的訂單也套用）</small></label>
+<div class="row" id="subsidyMeals"></div>
+<label>Google Sheets 網頁應用程式網址 <small>（gas/Code.gs 部署後的 /exec 網址）</small></label><input type="url" id="sheetUrl" placeholder="https://script.google.com/macros/s/…/exec">
+<label>Token <small>（Code.gs 執行 setup 後顯示）</small></label><input type="text" id="sheetToken" autocomplete="off">
+<p><button id="test" type="button" style="background:#888">測試連線</button> <button id="resync" type="button" style="background:#888">全部重新同步</button> <span id="sync-msg"></span></p>
 <p><button id="save">儲存</button><span id="msg"></span></p>
 <script src="config.js"></script>
 <script src="options.js"></script>

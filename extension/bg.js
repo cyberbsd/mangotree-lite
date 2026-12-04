@@ -1,4 +1,4 @@
-importScripts('config.js', 'parse.js');
+importScripts('config.js', 'parse.js', 'ledger.js');
 
 const S = chrome.storage.local;
 const get = async (k, d) => (await S.get(k))[k] ?? d;
@@ -130,6 +130,8 @@ async function startOrder(o) {
   const stock = await checkStock(items);                       // live check right before ordering
   if (stock.soldOut.length) throw new Error('已售完：' + stock.soldOut.join('、'));
   if (stock.low.length) items.forEach((l) => { const w = stock.low.find((x) => x.name === l.itemName); if (w) l.qty = w.left; });
+  // Remember who ordered what, so the confirmation page can be split by person (order-capture.js).
+  await S.set({ lastBasket: { at: Date.now(), slotKey: o.slotKey, date: o.date, items: items.map(({ vendorName, itemName, qty, person }) => ({ vendorName, itemName, qty, person: person || '' })) } });
   const pending = { id: `${Date.now()}`, items, slotKey: o.slotKey, date: o.date, stage: 'add', done: 0, startedAt: Date.now(), log: [] };
   await S.set({ pending });
   const url = items[0].vendorUrl + (items[0].vendorUrl.includes('?') ? '&' : '?') + 'mtl=' + pending.id;
@@ -144,6 +146,8 @@ chrome.runtime.onMessage.addListener((msg, sender, reply) => {
     else if (msg.type === 'refreshVendor') reply(await refreshVendor(msg.slotKey, msg.vendorId));
     else if (msg.type === 'refreshSlot') reply(await refreshSlot(msg.slotKey));
     else if (msg.type === 'checkStock') reply(await checkStock(msg.items));
+    else if (msg.type === 'sheetSync') reply(await syncSheets(!!msg.force));
+    else if (msg.type === 'sheetPing') { try { reply(await postSheet(msg.url, { token: msg.token, ping: true })); } catch (e) { reply({ ok: false, error: e.message }); } }
     else if (msg.type === 'order') reply(await startOrder(msg));
     else if (msg.type === 'remind') { await checkReminders(); reply(true); }
     else if (msg.type === 'ordered') {           // from content.js when checkout is done
@@ -155,13 +159,48 @@ chrome.runtime.onMessage.addListener((msg, sender, reply) => {
   return true;
 });
 
+// ---------- Google Sheets sync (gas/Code.gs web app) ----------
+const djb = (str) => { let h = 5381; for (let i = 0; i < str.length; i++) h = ((h << 5) + h + str.charCodeAt(i)) | 0; return String(h >>> 0); };
+async function postSheet(url, payload) {
+  const r = await fetch(url, { method: 'POST', headers: { 'content-type': 'text/plain;charset=utf-8' }, body: JSON.stringify(payload), redirect: 'follow' });
+  const t = await r.text();
+  try { return JSON.parse(t); } catch { throw new Error(`HTTP ${r.status}：回應不是 JSON（網址是否為 /exec、存取權是否設「任何人」？）`); }
+}
+let syncing = null;
+async function syncSheets(force = false) {
+  if (syncing) return syncing;
+  syncing = (async () => {
+    const st = await settings();
+    if (!st.sheetUrl || !st.sheetToken) return { ok: false, skipped: true, error: '尚未設定 Google Sheets' };
+    const ledger = await get('ledger', []), state = force ? {} : await get('sheetState', {});
+    const rows = new Map(ledger.map((o) => [o.orderNo, MTLedger.rowsFor(o, st.subsidy)]));
+    const upserts = ledger.filter((o) => state[o.orderNo] !== djb(JSON.stringify(rows.get(o.orderNo)))).map((o) => ({ orderNo: o.orderNo, ...rows.get(o.orderNo) }));
+    const deletes = Object.keys(force ? await get('sheetState', {}) : state).filter((no) => !rows.has(no));
+    if (!upserts.length && !deletes.length) return { ok: true, upserted: 0, deleted: 0 };
+    try {
+      const r = await postSheet(st.sheetUrl, { token: st.sheetToken, headers: MTLedger.HEADERS, upserts, deletes });
+      if (!r.ok) throw new Error(r.error || 'sheet error');
+      const next = {}; for (const [no, rw] of rows) next[no] = djb(JSON.stringify(rw));
+      await S.set({ sheetState: next, sheetStatus: { at: new Date().toISOString(), ok: true, upserted: upserts.length, deleted: deletes.length } });
+      return { ok: true, upserted: upserts.length, deleted: deletes.length };
+    } catch (e) {
+      await S.set({ sheetStatus: { at: new Date().toISOString(), ok: false, error: e.message } });
+      return { ok: false, error: e.message };
+    }
+  })().finally(() => { syncing = null; });
+  return syncing;
+}
+let syncTimer = null;
+chrome.storage.onChanged.addListener((c) => { if (c.ledger) { clearTimeout(syncTimer); syncTimer = setTimeout(() => syncSheets().catch(() => {}), 2000); } });
+
 // ---------- schedule ----------
 async function setupAlarms() {
   const st = await settings();
   chrome.alarms.create('scrape', { periodInMinutes: Math.max(10, st.scrapeEveryMin), delayInMinutes: 0.1 });
   chrome.alarms.create('remind', { periodInMinutes: 1, delayInMinutes: 1 });
+  chrome.alarms.create('sheet', { periodInMinutes: 10, delayInMinutes: 1 });   // retry failed syncs
 }
-chrome.alarms.onAlarm.addListener((a) => { if (a.name === 'scrape') scrape().then(checkReminders).catch((e) => console.warn(e)); if (a.name === 'remind') checkReminders().catch(() => {}); });
+chrome.alarms.onAlarm.addListener((a) => { if (a.name === 'scrape') scrape().then(checkReminders).catch((e) => console.warn(e)); if (a.name === 'remind') checkReminders().catch(() => {}); if (a.name === 'sheet') syncSheets().catch(() => {}); });
 chrome.runtime.onInstalled.addListener(setupAlarms);
 chrome.runtime.onStartup.addListener(setupAlarms);
 chrome.storage.onChanged.addListener((c) => { if (c.settings) setupAlarms(); });

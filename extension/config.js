@@ -19,6 +19,12 @@ const MT = {
     autoSubmit: false,               // press the final place-order button automatically
     note: '',                        // text for the store's 注意事項 textarea at checkout
     recordNet: false,                // log the storefront's XHR calls to storage (for debugging)
+    people: [],                      // 訂餐人員 (shared account: one order, several people)
+    me: '',                          // default person for new basket lines
+    subsidy: 150,                    // company subsidy per person per order (NT$); excess is self-paid
+    subsidyMeals: ['dinner-late'],   // meals the subsidy applies to (orders with unknown meal also get it)
+    sheetUrl: '',                    // Google Apps Script web app /exec URL (gas/Code.gs)
+    sheetToken: '',                  // TOKEN printed by setup() in Code.gs
   },
 };
 if (typeof globalThis !== 'undefined') globalThis.MT = MT;

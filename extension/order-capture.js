@@ -25,10 +25,18 @@
     if (key === saved) return;
     saved = key;
     order = { ...order, source: 'page', url: location.origin + location.pathname, capturedAt: new Date().toISOString() };
-    const { ledger = [] } = await S.get('ledger');
+    const { ledger = [], lastBasket, settings = {} } = await S.get(['ledger', 'lastBasket', 'settings']);
+    const st = { ...MT.defaults, ...settings };
+    const known = ledger.find((o) => o.orderNo === order.orderNo);
+    // A basket ordered through the extension in the last 3 hours tells who ordered which line.
+    if (!known && lastBasket && Date.now() - lastBasket.at < 3 * 3600e3 && order.items.length) {
+      order.items = MTLedger.assignPersons(order.items, lastBasket.items);
+      order.meal = (lastBasket.slotKey || '').split(':')[0]; order.mealDate = lastBasket.date;
+    }
+    if (!known) order.subsidyPer = !order.meal || st.subsidyMeals.includes(order.meal) ? st.subsidy : 0;
     const res = MTLedger.upsert(ledger, order);
     await S.set({ ledger: res.ledger });
-    const what = order.items.map((l) => `${l.item}×${l.qty}`).join('、');
+    const what = order.items.map((l) => `${l.person ? l.person + '：' : ''}${l.item}×${l.qty}`).join('、');
     if (order.needsItems) toast(`已記錄訂單 ${order.orderNo}（實付 NT$${order.total}）。品項清單是收合的，展開後會自動補上。`, false);
     else toast(`${res.added ? '已記錄' : '已更新'}訂單 ${order.orderNo}：${what}，實付 NT$${order.total}`);
   }

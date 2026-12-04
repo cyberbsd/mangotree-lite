@@ -8,6 +8,8 @@ const favKey = (s) => String(s || '').replace(/\s*\$?\s*\d+(\.\d+)?\s*$/, '').re
 const favHit = (slot, f) => { for (const v of slot.vendors) { if (v.id !== f.vendorId && v.name !== f.vendorName) continue; const it = (v.items || []).find((i) => i.name === f.itemName) || (v.items || []).find((i) => favKey(i.name) === favKey(f.itemName)); if (it) return { v, it }; } return null; };
 const lineOf = (v, it, qty = 1) => ({ vendorId: v.id, vendorName: v.name, vendorUrl: v.url, itemId: it.id, itemName: it.name, price: it.price, qty });
 const same = (a, b) => (a.vendorId === b.vendorId || a.vendorName === b.vendorName) && favKey(a.itemName) === favKey(b.itemName);
+const sameP = (a, b) => same(a, b) && (a.person || '') === (b.person || '');
+const esc = (t) => String(t ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const itemOut = (v, it) => it.qty === 0 || !!v.soldOut || !!v.error;
 const vendorOut = (v) => !!v.soldOut || !!v.error || (v.items.length > 0 && v.items.every((it) => it.qty === 0));
 const sortItems = (v) => [...v.items].sort((a, b) => itemOut(v, a) - itemOut(v, b));
@@ -23,7 +25,7 @@ const pickSlot = (slots) => {
   return live.find((s) => s.status === 'open') || live.filter((s) => s.status === 'upcoming').sort((a, b) => Date.parse(a.window.from) - Date.parse(b.window.from))[0] || live[0] || null;
 };
 let showExpired = false;
-let DATA, current;
+let DATA, current, who = null;   // who = person new basket lines are for (shared account)
 
 async function load() {
   const menu = await get('menu');
@@ -35,11 +37,21 @@ async function load() {
   const byKey = new Map(slots.map((s) => [s.key, s]));
   const liveBasket = basket.filter((l) => { const sl = byKey.get(l.slotKey); return sl && sl.date === l.date && !isExpired(sl); });
   if (liveBasket.length !== basket.length) { basket.length = 0; basket.push(...liveBasket); await S.set({ basket }); }
+  const st = { ...MT.defaults, ...settings };
+  if (who === null || (who && !st.people.includes(who))) who = (await get('who')) ?? st.me ?? '';
+  if (who && !st.people.includes(who)) who = st.people[0] || '';
   DATA = { slots, favorites, combos, basket, orders: orders.slice(-10).reverse(), pending, settings: { ...MT.defaults, ...settings }, scrapedAt: menu.scrapedAt };
   $('#meta').textContent = `菜單 ${fmt(menu.scrapedAt)} · 提醒 ${DATA.settings.remindMeals.join(',')} · 截止前 ${DATA.settings.minutesBeforeClose} 分${DATA.settings.autoSubmit ? ' · 自動送出' : ''}`;
   const keep = current && slots.find((s) => s.key === current.key);
   current = keep && (showExpired || !isExpired(keep)) ? keep : pickSlot(slots);
-  renderTabs(); render(); renderBasket();
+  renderTabs(); renderWho(); render(); renderBasket();
+}
+function renderWho() {
+  const people = DATA.settings.people;
+  $('#who').hidden = !people.length;
+  if (!people.length) return;
+  $('#who').innerHTML = '幫誰點：' + people.map((p) => `<span class="chip ${p === who ? 'on' : ''}" data-who="${esc(p)}">${esc(p)}</span>`).join('');
+  $('#who').querySelectorAll('[data-who]').forEach((c) => (c.onclick = async () => { who = c.dataset.who; await S.set({ who }); renderWho(); render(); }));
 }
 function renderTabs() {
   const expired = DATA.slots.filter(isExpired), shown = DATA.slots.filter((s) => showExpired || !isExpired(s));
@@ -50,13 +62,14 @@ function renderTabs() {
   $('#tabs .tab.active')?.scrollIntoView({ block: 'nearest', inline: 'center' });
 }
 const isFav = (v, it) => DATA.favorites.some((f) => same(f, lineOf(v, it)));
-const inBasket = (v, it) => DATA.basket.find((b) => same(b, lineOf(v, it)));
+const inBasket = (v, it) => DATA.basket.find((b) => sameP(b, { ...lineOf(v, it), person: who }));
+const othersQty = (v, it) => DATA.basket.filter((b) => same(b, lineOf(v, it)) && (b.person || '') !== (who || '')).reduce((a, b) => a + b.qty, 0);
 const enc = (o) => encodeURIComponent(JSON.stringify(o));
 
 function itemRow(v, it, inFav) {
   const line = lineOf(v, it), soldOut = itemOut(v, it), can = current.status === 'open' && !soldOut;
-  const b = inBasket(v, it);
-  return `<div class="item ${soldOut ? 'out' : ''}"><span class="n">${inFav ? v.name + ' · ' : ''}${it.name} <span class="q">${soldOut ? '售完' : it.qty != null ? '剩' + it.qty : ''}</span></span><span class="p">${it.priceLabel || ''}</span><button class="star" data-fav="${enc(line)}">${isFav(v, it) ? '★' : '☆'}</button>${b ? `<button class="sm" data-dec="${enc(line)}">−</button><b>${b.qty}</b>` : ''}<button class="primary sm" data-add="${enc(line)}" ${can ? '' : 'disabled'}>＋</button></div>`;
+  const b = inBasket(v, it), o = othersQty(v, it);
+  return `<div class="item ${soldOut ? 'out' : ''}"><span class="n">${inFav ? v.name + ' · ' : ''}${it.name} <span class="q">${soldOut ? '售完' : it.qty != null ? '剩' + it.qty : ''}${o ? ` · 別人已點 ${o}` : ''}</span></span><span class="p">${it.priceLabel || ''}</span><button class="star" data-fav="${enc(line)}">${isFav(v, it) ? '★' : '☆'}</button>${b ? `<button class="sm" data-dec="${enc(line)}">−</button><b>${b.qty}</b>` : ''}<button class="primary sm" data-add="${enc(line)}" ${can ? '' : 'disabled'}>＋</button></div>`;
 }
 function render() {
   const s = current; if (!s) { $('#main').innerHTML = '<div class="empty">目前沒有可訂的時段。<br>新菜單每週六公布，開放時會提醒。</div>'; return; }
@@ -88,12 +101,13 @@ function render() {
   $('#main').querySelectorAll('[data-fav]').forEach((b) => (b.onclick = async (e) => { e.stopPropagation(); const f = dec(b.dataset.fav); const i = DATA.favorites.findIndex((x) => same(x, f)); if (i >= 0) DATA.favorites.splice(i, 1); else DATA.favorites.unshift(f); await S.set({ favorites: DATA.favorites }); render(); }));
   $('#main').querySelectorAll('[data-add]').forEach((b) => (b.onclick = (e) => { e.stopPropagation(); addToBasket(dec(b.dataset.add), 1); }));
   $('#main').querySelectorAll('[data-dec]').forEach((b) => (b.onclick = (e) => { e.stopPropagation(); addToBasket(dec(b.dataset.dec), -1); }));
-  $('#main').querySelectorAll('[data-combo]').forEach((b) => (b.onclick = async () => { const c = DATA.combos[+b.dataset.combo]; for (const l of c.items) { const h = favHit(s, l); if (h) await addToBasket(lineOf(h.v, h.it), l.qty, true); } await saveBasket(); }));
+  $('#main').querySelectorAll('[data-combo]').forEach((b) => (b.onclick = async () => { const c = DATA.combos[+b.dataset.combo]; for (const l of c.items) { const h = favHit(s, l); if (h) await addToBasket(lineOf(h.v, h.it), l.qty, true, l.person); } await saveBasket(); }));
   $('#main').querySelectorAll('[data-combo-del]').forEach((b) => (b.onclick = async () => { DATA.combos.splice(+b.dataset.comboDel, 1); await S.set({ combos: DATA.combos }); render(); }));
   const c = $('#cancel'); if (c) c.onclick = async () => { await S.remove('pending'); load(); };
 }
-async function addToBasket(line, delta, defer = false) {
-  const i = DATA.basket.findIndex((b) => same(b, line));
+async function addToBasket(line, delta, defer = false, person) {
+  line = { ...line, person: person ?? (DATA.settings.people.length ? who : '') ?? '' };
+  const i = DATA.basket.findIndex((b) => sameP(b, line));
   if (i >= 0) { DATA.basket[i].qty += delta; if (DATA.basket[i].qty <= 0) DATA.basket.splice(i, 1); }
   else if (delta > 0) DATA.basket.push({ ...line, qty: delta, slotKey: current.key, date: current.date });
   if (!defer) await saveBasket();
@@ -104,9 +118,22 @@ function renderBasket() {
   if (!b.length) { bar.style.display = 'none'; return; }
   bar.style.display = 'block';
   const total = b.reduce((a, l) => a + (l.price || 0) * l.qty, 0), days = [...new Set(b.map((l) => l.date))];
-  $('#basket-list').innerHTML = b.map((l, i) => `<div class="item"><span class="n">${l.vendorName} · ${l.itemName}</span><span class="p">×${l.qty}</span><button class="sm" data-rm="${i}">✕</button></div>`).join('');
+  const people = DATA.settings.people;
+  const pick = (l, i) => people.length || l.person ? `<select class="who" data-who-i="${i}">${['', ...new Set([...people, l.person || ''])].map((p) => `<option value="${esc(p)}" ${p === (l.person || '') ? 'selected' : ''}>${p ? esc(p) : '未指定'}</option>`).join('')}</select>` : '';
+  $('#basket-list').innerHTML = b.map((l, i) => `<div class="item">${pick(l, i)}<span class="n">${esc(l.vendorName)} · ${esc(l.itemName)}</span><span class="p">×${l.qty}</span><button class="sm" data-rm="${i}">✕</button></div>`).join('');
+  // Per person: what they spend and what they pay themselves above the subsidy (if this meal is subsidised).
+  const meal = (b[0].slotKey || '').split(':')[0], cap = DATA.settings.subsidyMeals.includes(meal) ? DATA.settings.subsidy : 0;
+  const per = {}; for (const l of b) if (l.person) per[l.person] = (per[l.person] || 0) + (l.price || 0) * l.qty;
+  const split = Object.entries(per).map(([p, a]) => `${esc(p)} ${a}${cap && a > cap ? `（自付 ${a - cap}）` : ''}`).join(' · ');
   $('#basket-sum').textContent = `${b.length} 樣，約 NT$${total}${days.length > 1 ? '（⚠ 跨 ' + days.join(' / ') + '）' : ' · ' + (days[0] || '')}`;
+  $('#basket-who').innerHTML = split;
   $('#basket-list').querySelectorAll('[data-rm]').forEach((x) => (x.onclick = async () => { DATA.basket.splice(+x.dataset.rm, 1); await saveBasket(); }));
+  $('#basket-list').querySelectorAll('[data-who-i]').forEach((x) => (x.onchange = async () => {
+    const l = DATA.basket.splice(+x.dataset.whoI, 1)[0]; l.person = x.value;
+    const j = DATA.basket.findIndex((o) => sameP(o, l));
+    if (j >= 0) DATA.basket[j].qty += l.qty; else DATA.basket.push(l);
+    await saveBasket();
+  }));
   $('#go').disabled = !!DATA.pending;
 }
 $('#go').onclick = () => {
@@ -117,9 +144,9 @@ $('#go').onclick = () => {
   });
 };
 $('#clear').onclick = async () => { DATA.basket = []; await saveBasket(); };
-$('#save-combo').onclick = async () => { const name = prompt('組合名稱', '平常午餐'); if (!name) return; DATA.combos.unshift({ name, items: DATA.basket.map(({ vendorId, vendorName, itemName, qty }) => ({ vendorId, vendorName, itemName, qty })) }); await S.set({ combos: DATA.combos }); render(); };
+$('#save-combo').onclick = async () => { const name = prompt('組合名稱', '平常午餐'); if (!name) return; DATA.combos.unshift({ name, items: DATA.basket.map(({ vendorId, vendorName, itemName, qty, person }) => ({ vendorId, vendorName, itemName, qty, person: person || '' })) }); await S.set({ combos: DATA.combos }); render(); };
 $('#refresh').onclick = () => { $('#meta').textContent = '抓取中…'; chrome.runtime.sendMessage({ type: 'scrape' }, () => load()); };
 $('#opts').onclick = () => chrome.runtime.openOptionsPage();
-chrome.storage.onChanged.addListener((c) => { if (c.menu || c.pending || c.orders) load(); });
+chrome.storage.onChanged.addListener((c) => { if (c.menu || c.pending || c.orders || c.settings) load(); });
 setInterval(load, 60000);   // statuses move with the clock: a slot that just closed drops out, the next one is selected
 load();

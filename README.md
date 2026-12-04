@@ -128,18 +128,57 @@ this repository is public.
   by opening them once on the desktop. A collapsed item list is filled in as soon as it is expanded.
 * **Popup 📒:** month tabs, totals (訂單 / 件數 / 商品金額 / 購物金折抵 / 運費 / 實付), each order with its
   lines, **＋ 手動新增** (same order number adds another line), **匯出 Excel**, JSON backup / import.
-* **Excel layout:** `月報` (one row per month, COUNTIF/SUMIF formulas + total row), one sheet per month
-  (line items + 商品金額 / 購物金 / 運費 / 實付), `訂單` (one row per order), `明細` (one row per item).
+* **Excel layout:** `月報` (per month and per person per month, COUNTIF/SUMIF formulas), one sheet per
+  month (line items with 人員), `人員帳` (one row per person per order: 金額 / 公司補助 / 自付), `訂單`
+  (one row per order), `明細` (one row per item).
   Order numbers are stored as text so Excel keeps all 17 digits.
 * **CLI:**
 
 ```bash
 node src/ledger.js add --order 20261203075952668 --date "2026-12-03 03:59PM" --vendor 祿哥乾拌麵 \
-  --item '椒麻有機皮蛋肉臊麵(招牌推薦) $96' --price 96 --credit 96 --status 訂單處理中
+  --item '椒麻有機皮蛋肉臊麵(招牌推薦) $96' --price 96 --credit 96 --status 訂單處理中 --person 阿明 [--subsidy 0]
 node src/ledger.js import mangotree-ledger-<ts>.json   # merge a backup exported from the extension
 node src/ledger.js list
 node src/ledger.js export                              # → data/ledger.xlsx
 ```
+
+## Shared account: per-person subsidy (加班便當)
+
+For overtime dinners ordered on one shared account, with several people on one order and a company
+subsidy per person (default NT$150, the rest self-paid):
+
+1. ⚙ 設定 → **訂餐人員** (one name per line), **預設人員**, **公司補助** (NT$ per person per order) and
+   **補助適用餐別** (default 晚餐晚點拿). Also tick 晚餐晚點拿 under the meals to scrape, or it won't show.
+2. Popup: a **幫誰點** chip row appears. Pick a person, then ＋ the dishes for them; repeat per person. Each
+   basket line has a person drop-down, and the basket header shows each person's amount and self-paid part.
+   Saved combos keep the persons.
+3. **一次結帳** remembers the basket. When the confirmation page is captured (within 3 h), each line gets its
+   person back. The store merges the same dish into one line (雞腿飯 ×2), and the capture splits it again.
+4. 📒: change a line's person, ✂ splits a qty > 1 line, the **補助** tick turns the subsidy on or off for that
+   order (lunch is off by default). The month view has a per-person table: 次數 / 金額 / 補助 / 自付.
+
+Subsidy rule: per person per order, `補助 = min(上限, 該人金額)` and `自付 = 金額 − 補助`. Shipping is split
+equally. Lines with no person get no subsidy, and show as 未指定.
+
+### Google Sheets sync
+
+The extension pushes the ledger to a Google Sheet through a small Apps Script web app (`gas/Code.gs`).
+There's no OAuth in the extension. The script runs as the Sheet owner and checks a shared token.
+
+1. Create a Google Sheet → 擴充功能 → Apps Script → replace `Code.gs` with [`gas/Code.gs`](gas/Code.gs) → 儲存.
+2. Pick `setup` in the function list → 執行 → authorise. The TOKEN is printed in the log and written to the `設定` sheet.
+3. 部署 → 新增部署作業 → 類型 **網頁應用程式**, 執行身分 **我**, 存取權 **任何人** → 部署 → copy the `/exec` URL.
+4. Extension ⚙ 設定 → paste the URL and the token → **測試連線** → 儲存.
+
+Every change to the ledger is pushed about 2 s later. Only the changed orders are sent, and failures are
+retried every 10 min. 📒 shows the sync state and has a **立即同步** button. **全部重新同步** in 設定 re-sends everything.
+The Sheet gets `訂單`, `人員帳`, `明細` (rows replaced per order, so re-sending is safe), and `月報`, which holds
+QUERY formulas per month and per person per month. Edit people and subsidy in the extension, not in the
+Sheet: the next sync of that order overwrites its rows. Colleagues get read access by sharing the Sheet. If
+you change `Code.gs`, deploy a new version (管理部署作業 → 編輯 → 新版本) or the old code keeps running.
+
+`node test/gas-sim.cjs serve 3460` runs `Code.gs` against an in-memory fake of the Apps Script services, as
+a local endpoint (`http://localhost:3460/exec`, token printed at start, `/dump` shows the sheets) for testing.
 
 `extension/lib/xlsx.full.min.js` is SheetJS Community Edition 0.18.5 (Apache-2.0, `extension/lib/xlsx.LICENSE`),
 used only to write files.

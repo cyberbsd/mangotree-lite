@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "MangoTree Lite 工業東一區",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "One-click lunch orders on mangotree.tw for 工業東一區: compact menu, favorites, reminders.",
   "permissions": [
     "storage",
@@ -11,7 +11,9 @@
   ],
   "host_permissions": [
     "https://www.mangotree.tw/*",
-    "https://*.github.io/*"
+    "https://*.github.io/*",
+    "https://script.google.com/*",
+    "https://script.googleusercontent.com/*"
   ],
   "background": {
     "service_worker": "bg.js"
@@ -63,6 +65,7 @@
         "https://www.mangotree.tw/orders/*"
       ],
       "js": [
+        "config.js",
         "ledger.js",
         "order-capture.js"
       ],

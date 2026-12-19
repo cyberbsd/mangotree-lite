@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-19T09:30:31.473Z",
+ "scrapedAt": "2026-12-19T15:08:09.897Z",
  "area": {
   "slug": "gongye-e-1",
   "name": "工業東一區"
@@ -211,10 +211,10 @@
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 100,
+     "quantity": 90,
      "availableFrom": "2026-12-20T08:00:00.000Z",
      "availableUntil": "2026-12-21T01:50:00.000Z",
-     "maxOrderQty": 0,
+     "maxOrderQty": -1,
      "items": [
       {
        "id": "6b24cfb863434600014bf0b8",
@@ -230,14 +230,6 @@
        "name": "摩斯鱈魚堡組合餐 $105 / 摩斯鱈魚堡+北海道可樂餅",
        "price": 105,
        "priceLabel": "NT$105",
-       "qty": 10
-      },
-      {
-       "id": "6b24cfb863434600014bf0bf",
-       "sku": "ML228003",
-       "name": "和風舒活牛肉堡組合餐 $135 / 和風舒活牛肉堡+北海道可樂餅",
-       "price": 135,
-       "priceLabel": "NT$135",
        "qty": 10
       },
       {

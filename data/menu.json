@@ -1,5 +1,5 @@
 {
- "scrapedAt": "2026-12-26T01:54:57.756Z",
+ "scrapedAt": "2026-12-26T04:00:12.696Z",
  "area": {
   "slug": "gongye-e-1",
   "name": "工業東一區"
@@ -57,10 +57,10 @@
      "priceRange": "",
      "soldOut": false,
      "status": "active",
-     "quantity": 130,
+     "quantity": 170,
      "availableFrom": "2026-12-27T08:00:00.000Z",
      "availableUntil": "2026-12-28T01:50:00.000Z",
-     "maxOrderQty": 0,
+     "maxOrderQty": -1,
      "items": [
       {
        "id": "6b2ceebd6297fc0001dd2c33",
@@ -68,7 +68,7 @@
        "name": "豆漿(非基改) $20 / 有糖",
        "price": 20,
        "priceLabel": "NT$20",
-       "qty": 25
+       "qty": 35
       },
       {
        "id": "6b2ceebd6297fc0001dd2c34",
@@ -76,7 +76,7 @@
        "name": "豆漿(非基改) $20 / 無糖",
        "price": 20,
        "priceLabel": "NT$20",
-       "qty": 55
+       "qty": 65
       },
       {
        "id": "6b2ceebd6297fc0001dd2c38",
@@ -84,7 +84,7 @@
        "name": "黑芝麻堅果 $25 / 低糖",
        "price": 25,
        "priceLabel": "NT$25",
-       "qty": 15
+       "qty": 20
       },
       {
        "id": "6b2ceebd6297fc0001dd2c3b",
@@ -92,7 +92,7 @@
        "name": "黑芝麻豆漿 $25 / 低糖",
        "price": 25,
        "priceLabel": "NT$25",
-       "qty": 15
+       "qty": 20
       },
       {
        "id": "6b2ceebd6297fc0001dd2c3d",
@@ -100,7 +100,7 @@
        "name": "穀釀燕麥 $25 / 無加糖",
        "price": 25,
        "priceLabel": "NT$25",
-       "qty": 10
+       "qty": 15
       },
       {
        "id": "6b2ceebd6297fc0001dd2c40",
@@ -108,7 +108,7 @@
        "name": "紅豆薏仁 $25 / 正常",
        "price": 25,
        "priceLabel": "NT$25",
-       "qty": 10
+       "qty": 15
       }
      ]
     },
